@@ -1,0 +1,54 @@
+name: Profile stats
+
+# Refreshes data/stats.json from the GitHub API once a day and rebuilds the
+# SVGs/README. Also rebuilds whenever the content or the builder changes.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "profile.json"
+      - "build/**"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-stats-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build dependencies
+        run: pip install fonttools==4.67.0 pillow==12.3.0
+
+      - name: Fetch stats (keeps the previous file on any error)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python build/stats.py --login wolkowyski --out data/stats.json --exclude-languages-of OpenRGB_Custom
+
+      - name: Build SVGs and READMEs
+        run: python build/build.py
+
+      - name: Commit if anything changed
+        run: |
+          if [ -n "$(git status --porcelain -- data assets README.md variants)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A data assets README.md
+            if [ -d variants ]; then git add -A variants; fi
+            git commit -m "chore: actualizar estadísticas"
+            git push
+          else
+            echo "No changes."
+          fi

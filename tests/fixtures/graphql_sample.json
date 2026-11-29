@@ -1,0 +1,42 @@
+{
+  "data": {
+    "user": {
+      "contributionsCollection": {
+        "contributionCalendar": {
+          "totalContributions": 12,
+          "weeks": [
+            {"contributionDays": [
+              {"date": "2026-11-22", "contributionCount": 1},
+              {"date": "2026-11-23", "contributionCount": 0},
+              {"date": "2026-11-24", "contributionCount": 4},
+              {"date": "2026-11-25", "contributionCount": 2}
+            ]},
+            {"contributionDays": [
+              {"date": "2026-11-26", "contributionCount": 2},
+              {"date": "2026-11-27", "contributionCount": 3},
+              {"date": "2026-11-28", "contributionCount": 0}
+            ]}
+          ]
+        }
+      },
+      "repositories": {
+        "totalCount": 3,
+        "nodes": [
+          {"stargazerCount": 4, "languages": {"edges": [
+            {"size": 6000, "node": {"name": "Python", "color": "#3572A5"}},
+            {"size": 1000, "node": {"name": "HTML", "color": "#e34c26"}}
+          ]}},
+          {"stargazerCount": 1, "languages": {"edges": [
+            {"size": 2000, "node": {"name": "Rust", "color": "#dea584"}}
+          ]}},
+          {"stargazerCount": 0, "languages": {"edges": [
+            {"size": 500, "node": {"name": "C", "color": "#555555"}},
+            {"size": 300, "node": {"name": "Shell", "color": "#89e051"}},
+            {"size": 150, "node": {"name": "Pascal", "color": "#E3F171"}},
+            {"size": 50, "node": {"name": "Makefile", "color": "#427819"}}
+          ]}}
+        ]
+      }
+    }
+  }
+}
