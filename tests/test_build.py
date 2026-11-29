@@ -12,7 +12,7 @@ sys.path.insert(0, str(REPO / "build"))
 
 import build  # noqa: E402
 
-VARIANTS = ["a"]
+VARIANTS = ["a", "b"]
 EXTERNAL = re.compile(r'(?:href|src)="(https?:[^"]*)"|url\((https?:[^)]*)\)')
 
 
@@ -73,6 +73,22 @@ class ReadmeTests(BuildCase):
         for svg in (self.tmp / "assets" / "a" / "light").glob("*.svg"):
             self.assertIn(f'srcset="assets/a/dark/{svg.name}"', readme)
             self.assertIn(f'src="assets/a/light/{svg.name}"', readme)
+
+    def test_variant_readme_uses_relative_assets(self):
+        self.run_build("--main", "a")
+        other = (self.tmp / "variants" / "README-B.md").read_text(encoding="utf-8")
+        for svg in (self.tmp / "assets" / "b" / "light").glob("*.svg"):
+            self.assertIn(f'srcset="../assets/b/dark/{svg.name}"', other)
+
+    def test_switch_main_variant(self):
+        self.run_build("--main", "b")
+        main = (self.tmp / "README.md").read_text(encoding="utf-8")
+        self.assertIn('src="assets/b/light/header.svg"', main)
+        self.assertNotIn("assets/a/", main)
+        self.assertIn('src="../assets/a/light/header.svg"',
+                      (self.tmp / "variants" / "README-A.md").read_text(encoding="utf-8"))
+        self.assertFalse((self.tmp / "variants" / "README-B.md").exists())
+        self.assertEqual(self.profile()["main_variant"], "b")
 
     def test_build_without_stats_file(self):
         (self.tmp / "data" / "stats.json").unlink()

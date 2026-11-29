@@ -16,9 +16,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import readme  # noqa: E402
 import theme_a  # noqa: E402
+import theme_b  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-THEMES = {"a": theme_a}
+THEMES = {"a": theme_a, "b": theme_b}
 
 
 def load_stats(root: Path) -> dict | None:
@@ -50,10 +51,12 @@ def main(argv: list[str] | None = None, root: Path = ROOT) -> int:
         for mode in ("light", "dark"):
             shutil.rmtree(out_dir / mode, ignore_errors=True)
         assets = THEMES[variant].render_all(profile, stats, out_dir)
+        side_file = root / "variants" / f"README-{variant.upper()}.md"
         if variant == main_variant:
+            side_file.unlink(missing_ok=True)  # it is README.md now
             target, base = root / "README.md", f"assets/{variant}"
         else:
-            target, base = root / "variants" / f"README-{variant.upper()}.md", f"../assets/{variant}"
+            target, base = side_file, f"../assets/{variant}"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(readme.render(variant, assets, base, profile), encoding="utf-8")
         print(f"built variant {variant}: {len(assets)} assets -> {target.relative_to(root)}")
