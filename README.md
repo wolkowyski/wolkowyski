@@ -17,5 +17,65 @@
 </p>
 
 <p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/s02.svg"><img src="assets/a/light/s02.svg" alt="02 — Featured projects" width="100%"></picture>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/numa-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01.svg"><img src="assets/a/light/project-sys-01.svg" alt="Monitor NUMA (SYS-01)" width="33%"></picture></a><a href="https://github.com/wolkowyski/OpenRGB_Custom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02.svg"><img src="assets/a/light/project-sys-02.svg" alt="OpenRGB · BLEDOM driver (SYS-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-01.svg"><img src="assets/a/light/project-be-01.svg" alt="Idempotency &amp; Concurrency (BE-01)" width="33%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/numa-monitor/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01-link-0.svg"><img src="assets/a/light/project-sys-01-link-0.svg" alt="SYS-01: Releases"></picture></a><a href="https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02-link-1.svg"><img src="assets/a/light/project-sys-02-link-1.svg" alt="SYS-02: Windows build"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/competitor-watch-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-02.svg"><img src="assets/a/light/project-be-02.svg" alt="CompetitorWatch API (BE-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-03.svg"><img src="assets/a/light/project-sys-03.svg" alt="KernelFlow (SYS-03)" width="33%"></picture></a><a href="https://github.com/wolkowyski/inventario-electromisiones"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-03.svg"><img src="assets/a/light/project-be-03.svg" alt="Inventario Electromisiones (BE-03)" width="33%"></picture></a>
+</p>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/s03.svg"><img src="assets/a/light/s03.svg" alt="03 — Coursework" width="100%"></picture>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-01.svg"><img src="assets/a/light/course-uni-01.svg" alt="Idempotency &amp; Concurrency research (UNI-01)" width="33%"></picture></a><a href="https://github.com/FRRe-DS/2026-02-TPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-02.svg"><img src="assets/a/light/course-uni-02.svg" alt="Team TPI · mobility platform (UNI-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-03.svg"><img src="assets/a/light/course-uni-03.svg" alt="KernelFlow (UNI-03)" width="33%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/tp-investigacion-grupo2-ds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-01-link-0.svg"><img src="assets/a/light/course-uni-01-link-0.svg" alt="UNI-01: Terminal version"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/TPI-SSL-2025"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-04.svg"><img src="assets/a/light/course-uni-04.svg" alt="JSON lexer &amp; parser (UNI-04)" width="33%"></picture></a><a href="https://github.com/wolkowyski/la-conquista-pharo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-05.svg"><img src="assets/a/light/course-uni-05.svg" alt="La Conquista (UNI-05)" width="33%"></picture></a><a href="https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06.svg"><img src="assets/a/light/course-uni-06.svg" alt="Course archive (UNI-06)" width="33%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06-link-0.svg"><img src="assets/a/light/course-uni-06-link-0.svg" alt="UNI-06: Linked lists"></picture></a><a href="https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06-link-1.svg"><img src="assets/a/light/course-uni-06-link-1.svg" alt="UNI-06: Live demo"></picture></a>
+</p>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/s04.svg"><img src="assets/a/light/s04.svg" alt="04 — Certificates &amp; titles" width="100%"></picture>
+</p>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/cert-01.svg"><img src="assets/a/light/cert-01.svg" alt="Backend AI Engineering — FlyRank AI" width="19.8%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/cert-02.svg"><img src="assets/a/light/cert-02.svg" alt="AI Fluency — FlyRank AI" width="19.8%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/cert-03.svg"><img src="assets/a/light/cert-03.svg" alt="Web Development — Informatorio · Chaco" width="19.8%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/cert-04.svg"><img src="assets/a/light/cert-04.svg" alt="Intro to Programming — Informatorio · Chaco" width="19.8%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/cert-05.svg"><img src="assets/a/light/cert-05.svg" alt="Yo puedo programar — Junior Achievement × Microsoft" width="19.8%"></picture>
+</p>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/s05.svg"><img src="assets/a/light/s05.svg" alt="05 — Stack" width="100%"></picture>
+</p>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/stack.svg"><img src="assets/a/light/stack.svg" alt="Tech stack" width="100%"></picture>
+</p>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/s06.svg"><img src="assets/a/light/s06.svg" alt="06 — Telemetry" width="100%"></picture>
+</p>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/telemetry.svg"><img src="assets/a/light/telemetry.svg" alt="GitHub activity" width="100%"></picture>
+</p>
+
+<p align="left">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/footer.svg"><img src="assets/a/light/footer.svg" alt="Open to backend opportunities" width="100%"></picture>
 </p>

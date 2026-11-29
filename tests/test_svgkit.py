@@ -70,10 +70,18 @@ class DocumentTests(unittest.TestCase):
         self.assertIn('aria-label="Label &amp; co"', doc)
 
     def test_font_css_embeds_data_uri(self):
-        css = svgkit.font_css("grotesk-800")
-        self.assertIn("@font-face", css)
-        self.assertIn("data:font/woff;base64,", css)
-        self.assertIn('"BW Grotesk"', css)
+        doc = svgkit.document(100, 20, svgkit.text(0, 10, "Hi", "grotesk-800", 12, "#000"),
+                              svgkit.font_css("grotesk-800"), "x")
+        self.assertIn("@font-face", doc)
+        self.assertIn("data:font/woff;base64,", doc)
+        self.assertIn('"BW Grotesk"', doc)
+
+    def test_fonts_are_subset_to_the_text_used(self):
+        full = len((svgkit.CACHE / "grotesk-800.woff.b64").read_text(encoding="ascii"))
+        doc = svgkit.document(100, 20, svgkit.text(0, 10, "Braian", "grotesk-800", 12, "#000"),
+                              svgkit.font_css("grotesk-800"), "x")
+        embedded = doc.split("base64,")[1].split(")")[0]
+        self.assertLess(len(embedded), full / 3)
 
 
 if __name__ == "__main__":

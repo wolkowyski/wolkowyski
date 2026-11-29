@@ -10,25 +10,64 @@
     "part_no": "BW-2005",
     "status": "Open to backend opportunities",
     "tags": [
-      {"label": "BACKEND · APIs", "area": "backend"},
-      {"label": "SYSTEMS · LOW-LEVEL", "area": "systems"},
-      {"label": "UTN FRRe · 3RD YEAR", "area": "university"}
+      {
+        "label": "BACKEND · APIs",
+        "area": "backend"
+      },
+      {
+        "label": "SYSTEMS · LOW-LEVEL",
+        "area": "systems"
+      },
+      {
+        "label": "UTN FRRe · 3RD YEAR",
+        "area": "university"
+      }
     ],
     "links": [
-      {"id": "portfolio", "label": "Portfolio", "url": "https://wolkowyski.github.io/", "area": "backend"},
-      {"id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/wolkowyski/", "area": "backend"},
-      {"id": "email", "label": "Email", "url": "mailto:braianwolkowyski2005@gmail.com", "area": "systems"}
+      {
+        "id": "portfolio",
+        "label": "Portfolio",
+        "url": "https://wolkowyski.github.io/",
+        "area": "backend"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/wolkowyski/",
+        "area": "backend"
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "url": "mailto:braianwolkowyski2005@gmail.com",
+        "area": "systems"
+      }
     ],
     "cv": null
   },
   "whoami": {
     "media": null,
     "pairs": [
-      ["BUILD", "REST APIs · ingestion & scraping pipelines · LLM workflows"],
-      ["GOES DOWN TO", "NUMA topology · Bluetooth LE · CPU scheduling"],
-      ["NOW", "Backend AI Engineering Intern @ FlyRank AI"],
-      ["STUDYING", "Information Systems Eng. @ UTN FRRe · Beca Manuel Belgrano"],
-      ["RULE", "Every course becomes a project; every project ships with tests & docs"]
+      [
+        "BUILD",
+        "REST APIs · ingestion & scraping pipelines · LLM workflows"
+      ],
+      [
+        "GOES DOWN TO",
+        "NUMA topology · Bluetooth LE · CPU scheduling"
+      ],
+      [
+        "NOW",
+        "Backend AI Engineering Intern @ FlyRank AI"
+      ],
+      [
+        "STUDYING",
+        "Information Systems Eng. @ UTN FRRe · Beca Manuel Belgrano"
+      ],
+      [
+        "RULE",
+        "Every course becomes a project; every project ships with tests & docs"
+      ]
     ]
   },
   "focus": [
@@ -45,7 +84,13 @@
       "stack": "Rust · egui · Win32 / Linux sysfs",
       "url": "https://github.com/wolkowyski/numa-monitor",
       "image": null,
-      "extra_links": [{"label": "Releases", "icon": "download", "url": "https://github.com/wolkowyski/numa-monitor/releases/latest"}]
+      "extra_links": [
+        {
+          "label": "Releases",
+          "icon": "download",
+          "url": "https://github.com/wolkowyski/numa-monitor/releases/latest"
+        }
+      ]
     },
     {
       "title": "OpenRGB · BLEDOM driver",
@@ -54,7 +99,13 @@
       "stack": "C++ · Qt 6 · WinRT BLE",
       "url": "https://github.com/wolkowyski/OpenRGB_Custom",
       "image": null,
-      "extra_links": [{"label": "Windows build", "icon": "download", "url": "https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"}]
+      "extra_links": [
+        {
+          "label": "Windows build",
+          "icon": "download",
+          "url": "https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"
+        }
+      ]
     },
     {
       "title": "Idempotency & Concurrency",
@@ -63,7 +114,12 @@
       "stack": "Java 21 · Spring Boot · PostgreSQL · Docker",
       "url": "https://github.com/wolkowyski/demo-idempotencia-concurrencia",
       "image": null,
-      "extra_links": []
+      "extra_links": [],
+      "figure": [
+        "CLIENT",
+        "API",
+        "POSTGRES"
+      ]
     },
     {
       "title": "CompetitorWatch API",
@@ -72,7 +128,12 @@
       "stack": "FastAPI · SQLite · PyJWT · pytest",
       "url": "https://github.com/wolkowyski/competitor-watch-api",
       "image": null,
-      "extra_links": []
+      "extra_links": [],
+      "figure": [
+        "SITE",
+        "SCRAPER",
+        "SQLITE"
+      ]
     },
     {
       "title": "KernelFlow",
@@ -90,7 +151,12 @@
       "stack": "Python · Tkinter · BeautifulSoup",
       "url": "https://github.com/wolkowyski/inventario-electromisiones",
       "image": null,
-      "extra_links": []
+      "extra_links": [],
+      "figure": [
+        "SHOP",
+        "EXTRACT",
+        "PDF·CSV"
+      ]
     }
   ],
   "coursework": [
@@ -100,7 +166,13 @@
       "title": "Idempotency & Concurrency research",
       "highlight": "The same five cases as a Spring Boot API and as a step-by-step Python demo with real threads.",
       "url": "https://github.com/wolkowyski/demo-idempotencia-concurrencia",
-      "extra_links": [{"label": "Terminal version", "icon": "terminal", "url": "https://github.com/wolkowyski/tp-investigacion-grupo2-ds"}]
+      "extra_links": [
+        {
+          "label": "Terminal version",
+          "icon": "terminal",
+          "url": "https://github.com/wolkowyski/tp-investigacion-grupo2-ds"
+        }
+      ]
     },
     {
       "year": "2026",
@@ -141,41 +213,214 @@
       "highlight": "The full exercise guide solved, exams and labs in Pascal and C, plus an interactive linked-list visualizer.",
       "url": "https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos",
       "extra_links": [
-        {"label": "Linked lists", "icon": "code", "url": "https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"},
-        {"label": "Live demo", "icon": "play", "url": "https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"}
+        {
+          "label": "Linked lists",
+          "icon": "code",
+          "url": "https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"
+        },
+        {
+          "label": "Live demo",
+          "icon": "play",
+          "url": "https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"
+        }
       ]
     }
   ],
   "certificates": [
-    {"title": "Backend AI Engineering", "issuer": "FlyRank AI", "year": "2026", "hours": null, "image": null, "url": null, "featured": true},
-    {"title": "AI Fluency", "issuer": "FlyRank AI", "year": "2026", "hours": null, "image": null, "url": null, "featured": true},
-    {"title": "Web Development", "issuer": "Informatorio · Chaco", "year": "2025", "hours": 200, "image": null, "url": null, "featured": true},
-    {"title": "Intro to Programming", "issuer": "Informatorio · Chaco", "year": "2025", "hours": 56, "image": null, "url": null, "featured": true},
-    {"title": "Yo puedo programar", "issuer": "Junior Achievement × Microsoft", "year": "2023", "hours": 16, "image": null, "url": null, "featured": true}
+    {
+      "title": "Backend AI Engineering",
+      "issuer": "FlyRank AI",
+      "year": "2026",
+      "hours": null,
+      "image": null,
+      "url": null,
+      "featured": true
+    },
+    {
+      "title": "AI Fluency",
+      "issuer": "FlyRank AI",
+      "year": "2026",
+      "hours": null,
+      "image": null,
+      "url": null,
+      "featured": true
+    },
+    {
+      "title": "Web Development",
+      "issuer": "Informatorio · Chaco",
+      "year": "2025",
+      "hours": 200,
+      "image": null,
+      "url": null,
+      "featured": true
+    },
+    {
+      "title": "Intro to Programming",
+      "issuer": "Informatorio · Chaco",
+      "year": "2025",
+      "hours": 56,
+      "image": null,
+      "url": null,
+      "featured": true
+    },
+    {
+      "title": "Yo puedo programar",
+      "issuer": "Junior Achievement × Microsoft",
+      "year": "2023",
+      "hours": 16,
+      "image": null,
+      "url": null,
+      "featured": true
+    }
   ],
   "stack": [
-    {"group": "Languages", "area": "backend", "items": [
-      {"name": "Python", "slug": "python"}, {"name": "Java", "slug": "openjdk"}, {"name": "Rust", "slug": "rust"},
-      {"name": "C++", "slug": "cplusplus"}, {"name": "C", "slug": "c"}, {"name": "JavaScript", "slug": "javascript"},
-      {"name": "Bash", "slug": "gnubash"}, {"name": "SQL", "slug": null}
-    ]},
-    {"group": "Backend", "area": "backend", "items": [
-      {"name": "FastAPI", "slug": "fastapi"}, {"name": "Django", "slug": "django"}, {"name": "Spring Boot", "slug": "springboot"},
-      {"name": "Pydantic", "slug": "pydantic"}, {"name": "JWT", "slug": "jsonwebtokens"}, {"name": "Flyway", "slug": "flyway"}
-    ]},
-    {"group": "Data", "area": "backend", "items": [
-      {"name": "PostgreSQL", "slug": "postgresql"}, {"name": "SQLite", "slug": "sqlite"}, {"name": "MySQL", "slug": "mysql"}
-    ]},
-    {"group": "Systems & desktop", "area": "systems", "items": [
-      {"name": "Qt 6", "slug": "qt"}, {"name": "Bluetooth LE", "slug": "bluetooth"}, {"name": "Linux", "slug": "linux"},
-      {"name": "Windows", "slug": null}
-    ]},
-    {"group": "Testing, CI & tools", "area": "university", "items": [
-      {"name": "pytest", "slug": "pytest"}, {"name": "GitHub Actions", "slug": "githubactions"},
-      {"name": "Docker", "slug": "docker"}, {"name": "Git", "slug": "git"}
-    ]},
-    {"group": "Applied AI", "area": "systems", "items": [
-      {"name": "MCP", "slug": "modelcontextprotocol"}, {"name": "Claude", "slug": "claude"}, {"name": "RAG", "slug": null}
-    ]}
+    {
+      "group": "Languages",
+      "area": "backend",
+      "items": [
+        {
+          "name": "Python",
+          "slug": "python"
+        },
+        {
+          "name": "Java",
+          "slug": "openjdk"
+        },
+        {
+          "name": "Rust",
+          "slug": "rust"
+        },
+        {
+          "name": "C++",
+          "slug": "cplusplus"
+        },
+        {
+          "name": "C",
+          "slug": "c"
+        },
+        {
+          "name": "JavaScript",
+          "slug": "javascript"
+        },
+        {
+          "name": "Bash",
+          "slug": "gnubash"
+        },
+        {
+          "name": "SQL",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "group": "Backend",
+      "area": "backend",
+      "items": [
+        {
+          "name": "FastAPI",
+          "slug": "fastapi"
+        },
+        {
+          "name": "Django",
+          "slug": "django"
+        },
+        {
+          "name": "Spring Boot",
+          "slug": "springboot"
+        },
+        {
+          "name": "Pydantic",
+          "slug": "pydantic"
+        },
+        {
+          "name": "JWT",
+          "slug": "jsonwebtokens"
+        },
+        {
+          "name": "Flyway",
+          "slug": "flyway"
+        }
+      ]
+    },
+    {
+      "group": "Data",
+      "area": "backend",
+      "items": [
+        {
+          "name": "PostgreSQL",
+          "slug": "postgresql"
+        },
+        {
+          "name": "SQLite",
+          "slug": "sqlite"
+        },
+        {
+          "name": "MySQL",
+          "slug": "mysql"
+        }
+      ]
+    },
+    {
+      "group": "Systems & desktop",
+      "area": "systems",
+      "items": [
+        {
+          "name": "Qt 6",
+          "slug": "qt"
+        },
+        {
+          "name": "Bluetooth LE",
+          "slug": "bluetooth"
+        },
+        {
+          "name": "Linux",
+          "slug": "linux"
+        },
+        {
+          "name": "Windows",
+          "slug": null
+        }
+      ]
+    },
+    {
+      "group": "Testing, CI & tools",
+      "area": "university",
+      "items": [
+        {
+          "name": "pytest",
+          "slug": "pytest"
+        },
+        {
+          "name": "GitHub Actions",
+          "slug": "githubactions"
+        },
+        {
+          "name": "Docker",
+          "slug": "docker"
+        },
+        {
+          "name": "Git",
+          "slug": "git"
+        }
+      ]
+    },
+    {
+      "group": "Applied AI",
+      "area": "systems",
+      "items": [
+        {
+          "name": "MCP",
+          "slug": "modelcontextprotocol"
+        },
+        {
+          "name": "Claude",
+          "slug": "claude"
+        },
+        {
+          "name": "RAG",
+          "slug": null
+        }
+      ]
+    }
   ]
 }

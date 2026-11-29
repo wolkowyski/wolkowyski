@@ -25,8 +25,18 @@ def render(variant: str, assets: list[dict], base: str, profile: dict) -> str:
             groups[-1].append(asset)
         else:
             groups.append([asset])
+    open_details: str | None = None
     for group in groups:
+        details = group[0].get("details")
+        if open_details and details != open_details:
+            blocks.append("</details>")
+            open_details = None
+        if details and details != open_details:
+            blocks.append(f"<details>\n<summary><b>{esc(details)}</b></summary>")
+            open_details = details
         joiner = "" if group[0].get("inline") else "\n"
         inner = joiner.join(picture(base, a["name"], a["alt"], a.get("href"), a.get("width")) for a in group)
         blocks.append(f'<p align="{group[0].get("align", "left")}">\n{inner}\n</p>')
+    if open_details:
+        blocks.append("</details>")
     return "\n\n".join(blocks) + "\n"

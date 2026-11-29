@@ -87,18 +87,61 @@ def wrap(text: str, font: str, size: float, max_width: float, spacing: float = 0
     return lines
 
 
+FONT_MARKER = "/*@fonts {}*/"
+
+
 @lru_cache(maxsize=None)
-def _font_face(font: str) -> str:
+def _subset_b64(font: str, chars: str) -> str:
+    """The cached font reduced to the given characters (base64 WOFF)."""
+    from fontTools import subset
+    from fontTools.ttLib import TTFont
+
+    raw = base64.b64decode((CACHE / f"{font}.woff.b64").read_text(encoding="ascii"))
+    ttf = TTFont(io.BytesIO(raw))
+    options = subset.Options()
+    options.flavor = "woff"
+    options.layout_features = ["kern", "liga", "calt"]
+    options.name_IDs = []
+    options.hinting = False
+    subsetter = subset.Subsetter(options)
+    subsetter.populate(unicodes={ord(c) for c in chars} | {0x20})
+    subsetter.subset(ttf)
+    out = io.BytesIO()
+    ttf.flavor = "woff"
+    ttf.save(out)
+    return base64.b64encode(out.getvalue()).decode("ascii")
+
+
+def _font_face(font: str, chars: str) -> str:
     family, weight = FONT_FAMILY[font]
-    b64 = (CACHE / f"{font}.woff.b64").read_text(encoding="ascii")
     return (
         f'@font-face{{font-family:"{family}";font-weight:{weight};font-style:normal;'
-        f"src:url(data:font/woff;base64,{b64}) format('woff')}}"
+        f"src:url(data:font/woff;base64,{_subset_b64(font, chars)}) format('woff')}}"
     )
 
 
 def font_css(*fonts: str) -> str:
-    return "\n".join(_font_face(f) for f in dict.fromkeys(fonts))
+    """Placeholder expanded by document() with fonts subset to the text actually drawn."""
+    return FONT_MARKER.format(",".join(dict.fromkeys(fonts)))
+
+
+def _used_chars(body: str) -> str:
+    import html
+    import re
+
+    found = "".join(html.unescape(t) for t in re.findall(r">([^<>]+)<", body))
+    return "".join(sorted(set(found)))
+
+
+def _expand_fonts(css: str, body: str) -> str:
+    import re
+
+    chars = _used_chars(body)
+
+    def repl(match: "re.Match[str]") -> str:
+        return "\n".join(_font_face(f, chars) for f in match.group(1).split(",") if f)
+
+    return re.sub(r"/\*@fonts ([^*]*)\*/", repl, css)
 
 
 def image_uri(path: Path | str | None, max_w: int, max_h: int) -> str | None:
@@ -159,5 +202,5 @@ def document(w: int, h: int, body: str, css: str, label: str) -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
         f'fill="none" role="img" aria-label="{esc(label)}">'
         f"<title>{esc(label)}</title>"
-        f"<style>{css}\n{ANIM_CSS}</style>{body}</svg>"
+        f"<style>{_expand_fonts(css, body)}\n{ANIM_CSS}</style>{body}</svg>"
     )
