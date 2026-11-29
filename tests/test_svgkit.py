@@ -41,6 +41,18 @@ class MeasureTests(unittest.TestCase):
         self.assertGreater(svgkit.text_width("Semántica", "grotesk-400", 16), 0)
 
 
+class TextTests(unittest.TestCase):
+    def test_text_escapes_and_sets_font(self):
+        el = svgkit.text(10, 20, "A & B", "mono-600", 12, "#111", anchor="end", spacing=2, cls="rise d1")
+        node = ET.fromstring(el)
+        self.assertEqual(node.text, "A & B")
+        self.assertEqual(node.get("font-weight"), "600")
+        self.assertIn("BW Mono", node.get("font-family"))
+        self.assertEqual(node.get("text-anchor"), "end")
+        self.assertEqual(node.get("letter-spacing"), "2")
+        self.assertEqual(node.get("class"), "rise d1")
+
+
 class ImageTests(unittest.TestCase):
     def test_image_uri_missing_returns_none(self):
         self.assertIsNone(svgkit.image_uri(Path("does/not/exist.png"), 100, 100))

@@ -125,6 +125,35 @@ def image_uri(path: Path | str | None, max_w: int, max_h: int) -> str | None:
     return f"data:{mime};base64,{base64.b64encode(buffer.getvalue()).decode('ascii')}"
 
 
+def text(
+    x: float,
+    y: float,
+    s: str,
+    font: str,
+    size: float,
+    fill: str,
+    anchor: str = "start",
+    spacing: float = 0,
+    cls: str = "",
+    extra: str = "",
+) -> str:
+    family, weight = FONT_FAMILY[font]
+    stack = GROTESK_STACK if family == "BW Grotesk" else MONO_STACK
+    attrs = [
+        f'x="{x:g}"', f'y="{y:g}"', f"font-family='{stack}'", f'font-weight="{weight}"',
+        f'font-size="{size:g}"', f'fill="{fill}"',
+    ]
+    if anchor != "start":
+        attrs.append(f'text-anchor="{anchor}"')
+    if spacing:
+        attrs.append(f'letter-spacing="{spacing:g}"')
+    if cls:
+        attrs.append(f'class="{cls}"')
+    if extra:
+        attrs.append(extra)
+    return f"<text {' '.join(attrs)}>{esc(s)}</text>"
+
+
 def document(w: int, h: int, body: str, css: str, label: str) -> str:
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
