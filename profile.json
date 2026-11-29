@@ -1,0 +1,181 @@
+{
+  "main_variant": "a",
+  "login": "wolkowyski",
+  "person": {
+    "name": "Braian Wolkowyski",
+    "role": "Backend Developer · Information Systems Engineering @ UTN FRRe",
+    "tagline": "APIs, data pipelines, systems programming & applied AI",
+    "location": "Resistencia, AR",
+    "coords": "27.45° S 58.98° W",
+    "part_no": "BW-2005",
+    "status": "Open to backend opportunities",
+    "tags": [
+      {"label": "BACKEND · APIs", "area": "backend"},
+      {"label": "SYSTEMS · LOW-LEVEL", "area": "systems"},
+      {"label": "UTN FRRe · 3RD YEAR", "area": "university"}
+    ],
+    "links": [
+      {"id": "portfolio", "label": "Portfolio", "url": "https://wolkowyski.github.io/", "area": "backend"},
+      {"id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/wolkowyski/", "area": "backend"},
+      {"id": "email", "label": "Email", "url": "mailto:braianwolkowyski2005@gmail.com", "area": "systems"}
+    ],
+    "cv": null
+  },
+  "whoami": {
+    "media": null,
+    "pairs": [
+      ["BUILD", "REST APIs · ingestion & scraping pipelines · LLM workflows"],
+      ["GOES DOWN TO", "NUMA topology · Bluetooth LE · CPU scheduling"],
+      ["NOW", "Backend AI Engineering Intern @ FlyRank AI"],
+      ["STUDYING", "Information Systems Eng. @ UTN FRRe · Beca Manuel Belgrano"],
+      ["RULE", "Every course becomes a project; every project ships with tests & docs"]
+    ]
+  },
+  "focus": [
+    "low-latency API design",
+    "concurrency & locking",
+    "parsers & automata",
+    "operating systems"
+  ],
+  "projects": [
+    {
+      "title": "Monitor NUMA",
+      "area": "systems",
+      "description": "Live RAM and CPU per NUMA node for Windows and Linux, including the memory-only nodes Task Manager hides. History charts, topology view and CSV recording.",
+      "stack": "Rust · egui · Win32 / Linux sysfs",
+      "url": "https://github.com/wolkowyski/numa-monitor",
+      "image": null,
+      "extra_links": [{"label": "Releases", "icon": "download", "url": "https://github.com/wolkowyski/numa-monitor/releases/latest"}]
+    },
+    {
+      "title": "OpenRGB · BLEDOM driver",
+      "area": "systems",
+      "description": "OpenRGB fork with a native Bluetooth LE driver for ELK-BLEDOM LED strips: reverse-engineered protocol, effects with speed control, auto-reconnect.",
+      "stack": "C++ · Qt 6 · WinRT BLE",
+      "url": "https://github.com/wolkowyski/OpenRGB_Custom",
+      "image": null,
+      "extra_links": [{"label": "Windows build", "icon": "download", "url": "https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"}]
+    },
+    {
+      "title": "Idempotency & Concurrency",
+      "area": "backend",
+      "description": "Idempotency-Key header with request replay, plus pessimistic locking that prevents double bookings under concurrent requests. Verified against PostgreSQL in CI.",
+      "stack": "Java 21 · Spring Boot · PostgreSQL · Docker",
+      "url": "https://github.com/wolkowyski/demo-idempotencia-concurrencia",
+      "image": null,
+      "extra_links": []
+    },
+    {
+      "title": "CompetitorWatch API",
+      "area": "backend",
+      "description": "Competitor catalog ingestion & pricing API: signed expiring JWTs, polite paginated scraping, disk cache and idempotent upserts. ~40 ms from cache.",
+      "stack": "FastAPI · SQLite · PyJWT · pytest",
+      "url": "https://github.com/wolkowyski/competitor-watch-api",
+      "image": null,
+      "extra_links": []
+    },
+    {
+      "title": "KernelFlow",
+      "area": "systems",
+      "description": "OS simulator: MVT memory with Best-Fit and preemptive SRTF scheduling, checked step by step against a reference simulator over 800 random batches.",
+      "stack": "Python · unittest",
+      "url": "https://github.com/wolkowyski/KernelFlow-SO-Grupo15",
+      "image": null,
+      "extra_links": []
+    },
+    {
+      "title": "Inventario Electromisiones",
+      "area": "backend",
+      "description": "PrestaShop catalog extractor with a desktop GUI, concurrent fetching, change tracking between runs and PDF/CSV export.",
+      "stack": "Python · Tkinter · BeautifulSoup",
+      "url": "https://github.com/wolkowyski/inventario-electromisiones",
+      "image": null,
+      "extra_links": []
+    }
+  ],
+  "coursework": [
+    {
+      "year": "2026",
+      "course": "Desarrollo de Software",
+      "title": "Idempotency & Concurrency research",
+      "highlight": "The same five cases as a Spring Boot API and as a step-by-step Python demo with real threads.",
+      "url": "https://github.com/wolkowyski/demo-idempotencia-concurrencia",
+      "extra_links": [{"label": "Terminal version", "icon": "terminal", "url": "https://github.com/wolkowyski/tp-investigacion-grupo2-ds"}]
+    },
+    {
+      "year": "2026",
+      "course": "Desarrollo de Software",
+      "title": "Team TPI · mobility platform",
+      "highlight": "Built by the whole course; module M3 applies the idempotency and locking from the research demo.",
+      "url": "https://github.com/FRRe-DS/2026-02-TPI",
+      "extra_links": []
+    },
+    {
+      "year": "2026",
+      "course": "Sistemas Operativos",
+      "title": "KernelFlow",
+      "highlight": "MVT + Best-Fit + SRTF simulator, team of 7.",
+      "url": "https://github.com/wolkowyski/KernelFlow-SO-Grupo15",
+      "extra_links": []
+    },
+    {
+      "year": "2025",
+      "course": "Sintaxis y Semántica de los Lenguajes",
+      "title": "JSON lexer & parser",
+      "highlight": "PLY lexer, LALR parser, semantic validation and HTML translation with a Tkinter GUI. Team lead.",
+      "url": "https://github.com/wolkowyski/TPI-SSL-2025",
+      "extra_links": []
+    },
+    {
+      "year": "2024",
+      "course": "Paradigmas de Programación",
+      "title": "La Conquista",
+      "highlight": "Turn-based trivia & territory game in Pharo (Smalltalk) with a Morphic UI.",
+      "url": "https://github.com/wolkowyski/la-conquista-pharo",
+      "extra_links": []
+    },
+    {
+      "year": "2023–26",
+      "course": "Algoritmos y Estructuras de Datos",
+      "title": "Course archive",
+      "highlight": "The full exercise guide solved, exams and labs in Pascal and C, plus an interactive linked-list visualizer.",
+      "url": "https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos",
+      "extra_links": [
+        {"label": "Linked lists", "icon": "code", "url": "https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"},
+        {"label": "Live demo", "icon": "play", "url": "https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"}
+      ]
+    }
+  ],
+  "certificates": [
+    {"title": "Backend AI Engineering", "issuer": "FlyRank AI", "year": "2026", "hours": null, "image": null, "url": null, "featured": true},
+    {"title": "AI Fluency", "issuer": "FlyRank AI", "year": "2026", "hours": null, "image": null, "url": null, "featured": true},
+    {"title": "Web Development", "issuer": "Informatorio · Chaco", "year": "2025", "hours": 200, "image": null, "url": null, "featured": true},
+    {"title": "Intro to Programming", "issuer": "Informatorio · Chaco", "year": "2025", "hours": 56, "image": null, "url": null, "featured": true},
+    {"title": "Yo puedo programar", "issuer": "Junior Achievement × Microsoft", "year": "2023", "hours": 16, "image": null, "url": null, "featured": true}
+  ],
+  "stack": [
+    {"group": "Languages", "area": "backend", "items": [
+      {"name": "Python", "slug": "python"}, {"name": "Java", "slug": "openjdk"}, {"name": "Rust", "slug": "rust"},
+      {"name": "C++", "slug": "cplusplus"}, {"name": "C", "slug": "c"}, {"name": "JavaScript", "slug": "javascript"},
+      {"name": "Bash", "slug": "gnubash"}, {"name": "SQL", "slug": null}
+    ]},
+    {"group": "Backend", "area": "backend", "items": [
+      {"name": "FastAPI", "slug": "fastapi"}, {"name": "Django", "slug": "django"}, {"name": "Spring Boot", "slug": "springboot"},
+      {"name": "Pydantic", "slug": "pydantic"}, {"name": "JWT", "slug": "jsonwebtokens"}, {"name": "Flyway", "slug": "flyway"}
+    ]},
+    {"group": "Data", "area": "backend", "items": [
+      {"name": "PostgreSQL", "slug": "postgresql"}, {"name": "SQLite", "slug": "sqlite"}, {"name": "MySQL", "slug": "mysql"}
+    ]},
+    {"group": "Systems & desktop", "area": "systems", "items": [
+      {"name": "Qt 6", "slug": "qt"}, {"name": "Bluetooth LE", "slug": "bluetooth"}, {"name": "Linux", "slug": "linux"},
+      {"name": "Windows", "slug": null}
+    ]},
+    {"group": "Testing, CI & tools", "area": "university", "items": [
+      {"name": "pytest", "slug": "pytest"}, {"name": "GitHub Actions", "slug": "githubactions"},
+      {"name": "Docker", "slug": "docker"}, {"name": "Git", "slug": "git"}
+    ]},
+    {"group": "Applied AI", "area": "systems", "items": [
+      {"name": "MCP", "slug": "modelcontextprotocol"}, {"name": "Claude", "slug": "claude"}, {"name": "RAG", "slug": null}
+    ]}
+  ]
+}
