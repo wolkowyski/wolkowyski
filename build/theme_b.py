@@ -35,6 +35,15 @@ def _css(extra: str = "") -> str:
     return font_css(*FONTS) + extra
 
 
+def _fit(s: str, font: str, size: float, max_w: float, spacing: float = 0) -> str:
+    """Single-line text shortened with an ellipsis when it would not fit."""
+    if text_width(s, font, size, spacing) <= max_w:
+        return s
+    while len(s) > 1 and text_width(s + "…", font, size, spacing) > max_w:
+        s = s[:-1]
+    return s.rstrip() + "…"
+
+
 def _rule(y: float, p: dict, x1: float = 0, x2: float = W, cls: str = "draw") -> str:
     return f'<line class="{cls}" x1="{x1}" y1="{y}" x2="{x2}" y2="{y}" stroke="{p["rule"]}"/>'
 
@@ -53,14 +62,16 @@ def header(profile: dict, mode: str, today: date | None = None) -> str:
     size = 64
     while text_width(person["name"], "mono-400", size, -2) > W - 10 and size > 36:
         size -= 2
-    body.append(f'<g class="rise d2">{text(-2, 150, person["name"], "mono-400", size, p["bone"], spacing=-2)}</g>')
-    body.append(f'<g class="fade d3">{text(0, 190, person["role"] + ".", "mono-400", 17, p["muted"])}</g>')
+    body.append(f'<g class="rise d2">{text(0, 150, person["name"], "mono-400", size, p["bone"], spacing=-2)}</g>')
+    role = _fit(person["role"] + ".", "mono-400", 17, W)
+    body.append(f'<g class="fade d3">{text(0, 190, role, "mono-400", 17, p["muted"])}</g>')
 
     # FOCUS ▸ rotating phrases with a blinking block cursor after each one
     label = "FOCUS  ▸  "
     lx = text_width(label, "mono-400", 13, 1)
     body.append(f'<g class="fade d4">{text(0, 250, label, "mono-400", 13, p["dim"], spacing=1)}</g>')
     for i, phrase in enumerate(profile.get("focus", [])[:4]):
+        phrase = _fit(phrase, "mono-600", 13, W - lx - 24, 1)
         pw = text_width(phrase, "mono-600", 13, 1)
         body.append(
             f'<g class="rot r{i + 1}">{text(lx, 250, phrase, "mono-600", 13, p["acc"], spacing=1)}'
@@ -155,15 +166,30 @@ def _mini_figure(seed: str, p: dict, x: float, y: float) -> str:
     return "".join(cells)
 
 
+STACK_COL_W = 190
+X_TEXT = 64 + THUMB_W + 24
+TEXT_W = W - STACK_COL_W - 20 - X_TEXT
+
+
+def _row_lines(item: dict) -> dict:
+    return {
+        "title": wrap(item["title"], "mono-600", 17, TEXT_W),
+        "desc": wrap(item["description"], "mono-400", 12.5, TEXT_W),
+        "stack": wrap(item["stack"].upper() + " ↗", "mono-400", 10.5, STACK_COL_W, 1),
+    }
+
+
 def index_row_height(item: dict) -> int:
-    lines = wrap(item["description"], "mono-400", 12.5, 520)
-    return max(THUMB_H + 32, 62 + 19 * len(lines) + 16)
+    l = _row_lines(item)
+    text_h = 40 + 24 * (len(l["title"]) - 1) + 26 + 19 * len(l["desc"]) + 8
+    stack_h = 40 + 16 * len(l["stack"]) + 8
+    return int(max(THUMB_H + 32, text_h, stack_h))
 
 
 def index_row(item: dict, n: int, mode: str) -> str:
     p = PALETTE[mode]
+    l = _row_lines(item)
     h = index_row_height(item)
-    x_text = 64 + THUMB_W + 24
     uri = image_uri(item.get("image"), THUMB_W, THUMB_H)
     body = [text(0, 40, f"{n:03d}", "mono-600", 13, p["acc"], cls="fade d1")]
     body.append(f'<rect x="64.5" y="16.5" width="{THUMB_W - 1}" height="{THUMB_H - 1}" fill="{p["card"]}" stroke="{p["rule"]}"/>')
@@ -171,33 +197,50 @@ def index_row(item: dict, n: int, mode: str) -> str:
         body.append(f'<image class="fade d2" href="{uri}" x="65" y="17" width="{THUMB_W - 2}" height="{THUMB_H - 2}" preserveAspectRatio="xMidYMid slice"/>')
     else:
         body.append(_mini_figure(item["title"], p, 64, 16))
-    body.append(text(x_text, 40, item["title"], "mono-600", 17, p["bone"], cls="rise d2"))
-    y = 66
-    for line in wrap(item["description"], "mono-400", 12.5, 520):
-        body.append(text(x_text, y, line, "mono-400", 12.5, p["muted"], cls="rise d3"))
+    y = 40
+    for line in l["title"]:
+        body.append(text(X_TEXT, y, line, "mono-600", 17, p["bone"], cls="rise d2"))
+        y += 24
+    y += 2
+    for line in l["desc"]:
+        body.append(text(X_TEXT, y, line, "mono-400", 12.5, p["muted"], cls="rise d3"))
         y += 19
-    stack_lines = wrap(item["stack"].upper() + " ↗", "mono-400", 10.5, 190, 1)
-    for j, line in enumerate(stack_lines):
+    for j, line in enumerate(l["stack"]):
         body.append(text(W, 40 + j * 16, line, "mono-400", 10.5, p["muted"], anchor="end", spacing=1, cls="fade d4"))
     body.append(_rule(h - 1, p, cls="draw d3"))
     return document(W, h, "".join(body), _css(), f"{n:03d} {item['title']} — {item['description']}")
 
 
+def _course_lines(item: dict) -> dict:
+    label = _fit(item["course"].upper() + " ↗", "mono-400", 10, 300, 1)
+    label_w = text_width(label, "mono-400", 10, 1)
+    return {
+        "label": label,
+        "title": wrap(item["title"], "mono-600", 15.5, W - label_w - 30 - 160),
+        "desc": wrap(item["highlight"], "mono-400", 12.5, W - 160 - 20),
+    }
+
+
 def course_row_height(item: dict) -> int:
-    return 50 + 19 * len(wrap(item["highlight"], "mono-400", 12.5, 640)) + 14
+    l = _course_lines(item)
+    return int(34 + 22 * (len(l["title"]) - 1) + 24 + 19 * len(l["desc"]) + 14)
 
 
 def course_row(item: dict, n: int, mode: str) -> str:
     p = PALETTE[mode]
+    l = _course_lines(item)
     h = course_row_height(item)
     body = [
         text(0, 34, f"{n:03d}", "mono-600", 13, p["acc"], cls="fade d1"),
-        text(64, 34, item["year"], "mono-600", 13, p["bone"], cls="fade d1"),
-        text(160, 34, item["title"], "mono-600", 15.5, p["bone"], cls="rise d2"),
-        text(W, 34, item["course"].upper() + " ↗", "mono-400", 10, p["muted"], anchor="end", spacing=1, cls="fade d3"),
+        text(64, 34, str(item["year"]), "mono-600", 13, p["bone"], cls="fade d1"),
+        text(W, 34, l["label"], "mono-400", 10, p["muted"], anchor="end", spacing=1, cls="fade d3"),
     ]
-    y = 58
-    for line in wrap(item["highlight"], "mono-400", 12.5, 640):
+    y = 34
+    for line in l["title"]:
+        body.append(text(160, y, line, "mono-600", 15.5, p["bone"], cls="rise d2"))
+        y += 22
+    y += 2
+    for line in l["desc"]:
         body.append(text(160, y, line, "mono-400", 12.5, p["muted"], cls="rise d3"))
         y += 19
     body.append(_rule(h - 1, p, cls="draw d3"))
@@ -231,7 +274,7 @@ def ledger_card(cert: dict, mode: str, height: int | None = None) -> str:
     for line in wrap(cert["title"], "mono-600", 13, LEDGER_W - 28):
         body.append(text(14, y, line, "mono-600", 13, p["bone"], cls="rise d2"))
         y += 18
-    meta = " · ".join(x for x in [cert["issuer"].upper(), cert["year"], f"{cert['hours']} H" if cert.get("hours") else None] if x)
+    meta = " · ".join(str(x) for x in [cert["issuer"].upper(), cert["year"], f"{cert['hours']} H" if cert.get("hours") else None] if x)
     for line in wrap(meta, "mono-400", 9.5, LEDGER_W - 28, 1.5)[:2]:
         body.append(text(14, y + 2, line, "mono-400", 9.5, p["muted"], spacing=1.5, cls="fade d3"))
         y += 14

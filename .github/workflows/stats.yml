@@ -30,7 +30,7 @@ jobs:
           python-version: "3.12"
 
       - name: Install build dependencies
-        run: pip install fonttools pillow
+        run: pip install fonttools==4.67.0 pillow==12.3.0
 
       - name: Fetch stats (keeps the previous file on any error)
         env:

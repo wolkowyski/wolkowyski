@@ -47,48 +47,71 @@ def _crop_marks(x: float, y: float, w: float, h: float, color: str, size: float 
 
 
 # ----------------------------------------------------------------- header
+HEADER_TEXT_MAX = 690  # text column ends before the pinout chip's left labels
+
+
 def header(profile: dict, mode: str, today: date | None = None) -> str:
     p = PALETTE[mode]
     person = profile["person"]
-    h = 330
-    body = [
-        f'<rect x="0.5" y="0.5" width="{W - 1}" height="{h - 1}" rx="4" fill="{p["paper"]}" stroke="{p["rule"]}"/>',
-        _crop_marks(14, 14, W - 28, h - 28, p["graphite"]),
-        f'<g class="fade d1">{text(40, 46, f"PART Nº {person["part_no"]} · REV {_rev(today)}", "mono-400", 11, p["graphite"], spacing=3)}'
-        f'{text(W - 40, 46, f"{person["location"]} · {person["coords"]}".upper(), "mono-400", 11, p["graphite"], anchor="end", spacing=3)}</g>',
-        f'<line class="draw" x1="40" y1="62" x2="{W - 40}" y2="62" stroke="{p["rule"]}" stroke-width="1"/>',
-    ]
-    # Name: as large as fits next to the pinout chip.
+    # Name: as large as fits next to the pinout chip, then wrapped if still too long.
     name = person["name"]
     size = 72
-    while text_width(name, "grotesk-800", size) > 640 and size > 40:
+    while text_width(name, "grotesk-800", size, -1.5) > HEADER_TEXT_MAX - 40 and size > 40:
         size -= 2
-    body.append(f'<g class="rise d2">{text(38, 150, name, "grotesk-800", size, p["ink"], spacing=-1.5)}</g>')
-    body.append(f'<g class="rise d3">{text(40, 190, person["role"], "grotesk-400", 18, p["graphite"])}</g>')
-    body.append(f'<g class="rise d4">{text(40, 218, person["tagline"], "mono-400", 13, p["graphite"])}</g>')
+    name_lines = wrap(name, "grotesk-800", size, HEADER_TEXT_MAX - 40, -1.5)
+    role_lines = wrap(person["role"], "grotesk-400", 18, HEADER_TEXT_MAX - 40)
+    tag_lines = wrap(person["tagline"], "mono-400", 13, HEADER_TEXT_MAX - 40)
 
-    # Area tags
-    x = 40
+    rows = []
+    y = 150
+    for line in name_lines:
+        rows.append(f'<g class="rise d2">{text(38, y, line, "grotesk-800", size, p["ink"], spacing=-1.5)}</g>')
+        y += size * 1.05
+    y += 40 - size * 1.05
+    for line in role_lines:
+        rows.append(f'<g class="rise d3">{text(40, y, line, "grotesk-400", 18, p["graphite"])}</g>')
+        y += 24
+    y += 4
+    for line in tag_lines:
+        rows.append(f'<g class="rise d4">{text(40, y, line, "mono-400", 13, p["graphite"])}</g>')
+        y += 18
+    tags_y = max(y + 4, 240)
+
+    # Area tags (start a new row when they would reach the chip)
+    x, row_y = 40, tags_y
     for i, tag in enumerate(person["tags"]):
         color = p[tag["area"]]
         tw = text_width(tag["label"], "mono-600", 11, 1.5) + 22
-        body.append(
-            f'<g class="rise d{5 + i}"><rect x="{x}" y="240" width="{tw:.0f}" height="26" rx="2" stroke="{color}" fill="none"/>'
-            f'{text(x + 11, 257.5, tag["label"], "mono-600", 11, color, spacing=1.5)}</g>'
+        if x + tw > HEADER_TEXT_MAX and x > 40:
+            x, row_y = 40, row_y + 34
+        rows.append(
+            f'<g class="rise d{min(5 + i, 8)}"><rect x="{x}" y="{row_y}" width="{tw:.0f}" height="26" rx="2" stroke="{color}" fill="none"/>'
+            f'{text(x + 11, row_y + 17.5, tag["label"], "mono-600", 11, color, spacing=1.5)}</g>'
         )
         x += tw + 10
 
-    body.append(_pinout_chip(p, x0=730, y0=96))
-
-    # Title block (bottom strip of the sheet)
-    body.append(f'<line class="draw d4" x1="40" y1="286" x2="{W - 40}" y2="286" stroke="{p["rule"]}"/>')
+    rule_y = max(row_y + 46, 286)
+    h = int(rule_y + 44)
+    part = f"PART Nº {person['part_no']} · REV {_rev(today)}"
+    place = f"{person['location']} · {person['coords']}".upper()
+    body = [
+        f'<rect x="0.5" y="0.5" width="{W - 1}" height="{h - 1}" rx="4" fill="{p["paper"]}" stroke="{p["rule"]}"/>',
+        _crop_marks(14, 14, W - 28, h - 28, p["graphite"]),
+        f'<g class="fade d1">{text(40, 46, part, "mono-400", 11, p["graphite"], spacing=3)}'
+        f'{text(W - 40, 46, place, "mono-400", 11, p["graphite"], anchor="end", spacing=3)}</g>',
+        f'<line class="draw" x1="40" y1="62" x2="{W - 40}" y2="62" stroke="{p["rule"]}" stroke-width="1"/>',
+        *rows,
+        _pinout_chip(p, x0=730, y0=96),
+        f'<line class="draw d4" x1="40" y1="{rule_y}" x2="{W - 40}" y2="{rule_y}" stroke="{p["rule"]}"/>',
+    ]
     status = "STATUS · " + person["status"].upper()
     status_x = W - 40 - text_width(status, "mono-600", 10.5, 2)
+    sy = rule_y + 22
     body.append(
-        f'<g class="fade d6">{text(40, 308, "DOC · GITHUB PROFILE", "mono-400", 10.5, p["graphite"], spacing=2.5)}'
-        f'{text(300, 308, "SHEET 1 OF 1", "mono-400", 10.5, p["graphite"], spacing=2.5)}'
-        f'<circle class="pulse" cx="{status_x - 12:.1f}" cy="304.5" r="4" fill="{p["ok"]}"/>'
-        f'{text(status_x, 308, status, "mono-600", 10.5, p["ink"], spacing=2)}</g>'
+        f'<g class="fade d6">{text(40, sy, "DOC · GITHUB PROFILE", "mono-400", 10.5, p["graphite"], spacing=2.5)}'
+        f'{text(300, sy, "SHEET 1 OF 1", "mono-400", 10.5, p["graphite"], spacing=2.5)}'
+        f'<circle class="pulse" cx="{status_x - 12:.1f}" cy="{sy - 3.5}" r="4" fill="{p["ok"]}"/>'
+        f'{text(status_x, sy, status, "mono-600", 10.5, p["ink"], spacing=2)}</g>'
     )
     return document(W, h, "".join(body), font_css(*FONTS_ALL), f"{name} — {person['role']}")
 
@@ -416,7 +439,7 @@ PLATE_IMG_H = 118
 
 def _plate_lines(cert: dict) -> dict:
     inner = PLATE_W - 28
-    meta = " · ".join(x for x in [cert["year"], f"{cert['hours']} H" if cert.get("hours") else None] if x)
+    meta = " · ".join(str(x) for x in [cert["year"], f"{cert['hours']} H" if cert.get("hours") else None] if x)
     return {
         "title": wrap(cert["title"], "grotesk-800", 14.5, inner),
         "issuer": wrap(cert["issuer"].upper(), "mono-400", 9, inner, 1),

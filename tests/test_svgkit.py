@@ -26,11 +26,14 @@ class MeasureTests(unittest.TestCase):
             self.assertLessEqual(svgkit.text_width(line, "mono-400", 13), 300)
         self.assertEqual(" ".join(lines), LONG_TEXT)
 
-    def test_wrap_long_word_alone(self):
-        word = "x" * 80
-        lines = svgkit.wrap(f"short {word} tail", "mono-400", 13, 200)
-        self.assertIn(word, lines)
-        self.assertEqual(lines, ["short", word, "tail"])
+    def test_wrap_breaks_word_longer_than_line(self):
+        word = "demo-idempotencia-concurrencia-and-more"
+        lines = svgkit.wrap(f"short {word} tail", "grotesk-800", 20, 150)
+        self.assertEqual(lines[0], "short")
+        self.assertEqual(lines[-1], "tail")
+        self.assertEqual("".join(lines[1:-1]), word)
+        for line in lines:
+            self.assertLessEqual(svgkit.text_width(line, "grotesk-800", 20), 150)
 
     def test_width_unknown_glyph_fallback(self):
         self.assertEqual(
@@ -59,6 +62,15 @@ class ImageTests(unittest.TestCase):
         self.assertIsNone(svgkit.image_uri(None, 100, 100))
 
 
+class ImageFileTests(unittest.TestCase):
+    def test_image_uri_non_image_returns_none(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            pdf = Path(tmp) / "cert.pdf"
+            pdf.write_bytes(b"%PDF-1.4 not an image")
+            self.assertIsNone(svgkit.image_uri(pdf, 100, 100))
+
+
 class DocumentTests(unittest.TestCase):
     def test_document_is_valid_xml_and_has_reduced_motion(self):
         doc = svgkit.document(
@@ -73,7 +85,7 @@ class DocumentTests(unittest.TestCase):
         doc = svgkit.document(100, 20, svgkit.text(0, 10, "Hi", "grotesk-800", 12, "#000"),
                               svgkit.font_css("grotesk-800"), "x")
         self.assertIn("@font-face", doc)
-        self.assertIn("data:font/woff;base64,", doc)
+        self.assertIn("data:font/ttf;base64,", doc)
         self.assertIn('"BW Grotesk"', doc)
 
     def test_output_is_deterministic_across_runs(self):
@@ -86,6 +98,22 @@ class DocumentTests(unittest.TestCase):
         first = render()
         time.sleep(1.1)  # fontTools stamps head.modified with the current second
         self.assertEqual(first, render())
+
+    def test_output_independent_of_zlib_build(self):
+        """CI (Ubuntu zlib) and Windows (zlib-ng) must produce identical bytes."""
+        import zlib
+        from unittest import mock
+
+        def render():
+            svgkit._subset_b64.cache_clear()
+            return svgkit.document(100, 20, svgkit.text(0, 10, "Same", "mono-400", 12, "#000"),
+                                   svgkit.font_css("mono-400"), "x")
+        first = render()
+        real = zlib.compress
+        with mock.patch("zlib.compress", lambda data, level=-1, **kw: real(data, 1)):
+            second = render()
+        svgkit._subset_b64.cache_clear()
+        self.assertEqual(first, second)
 
     def test_fonts_are_subset_to_the_text_used(self):
         full = len((svgkit.CACHE / "grotesk-800.woff.b64").read_text(encoding="ascii"))

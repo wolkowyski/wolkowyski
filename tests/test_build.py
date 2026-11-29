@@ -98,6 +98,30 @@ class ReadmeTests(BuildCase):
 
 import svgkit  # noqa: E402
 import theme_a  # noqa: E402
+import theme_b  # noqa: E402
+
+SVG_NS = "{http://www.w3.org/2000/svg}"
+
+
+def overflows(svg: str) -> list[str]:
+    """Texts whose measured extent leaves the viewBox."""
+    root = ET.fromstring(svg)
+    vb_w = float(root.get("viewBox").split()[2])
+    bad = []
+    for node in root.iter(f"{SVG_NS}text"):
+        width = svgkit.text_width(node.text or "", font_key(node), float(node.get("font-size")),
+                                  float(node.get("letter-spacing") or 0))
+        x = float(node.get("x"))
+        anchor = node.get("text-anchor") or "start"
+        left, right = {"start": (x, x + width), "end": (x - width, x),
+                       "middle": (x - width / 2, x + width / 2)}[anchor]
+        if left < -0.5 or right > vb_w + 0.5:
+            bad.append(f"{node.text!r} [{left:.0f}, {right:.0f}] / {vb_w:.0f}")
+    return bad
+
+
+def text_nodes(svg: str, size: str) -> list:
+    return [n for n in ET.fromstring(svg).iter(f"{SVG_NS}text") if n.get("font-size") == size]
 
 SHORT = {"title": "Tiny", "area": "backend", "description": "Short text.", "stack": "Go",
          "url": "https://example.com/a", "image": None, "extra_links": []}
@@ -178,6 +202,65 @@ class ContentReadmeTests(BuildCase):
             self.assertIn(f'href="{item["url"]}"', readme)
         light = {p.stem for p in (self.tmp / "assets" / "a" / "light").glob("cert-*.svg")}
         self.assertEqual(len(light), len(self.profile()["certificates"]))
+
+
+LONG_TITLE = "Distributed rate limiter and idempotent payment gateway with exactly-once semantics"
+
+
+class OverflowTests(BuildCase):
+    def adversarial_profile(self) -> dict:
+        data = self.profile()
+        data["person"]["role"] = "Backend Developer & Platform Engineer · Information Systems Engineering student @ UTN FRRe"
+        data["focus"] = ["designing very low-latency, horizontally scalable APIs for payments and bookings"] + data["focus"]
+        for item in data["projects"]:
+            item["title"] = LONG_TITLE
+            item["stack"] = " · ".join(["PostgreSQL", "Kubernetes", "Terraform"] * 5)
+        data["projects"][0]["title"] = "demo-idempotencia-concurrencia-postgres"
+        for item in data["coursework"]:
+            item["title"] = LONG_TITLE
+        for cert in data["certificates"]:
+            cert["title"] = "Introducción-a-la-Programación-Avanzada"
+            cert["year"] = 2025
+        return data
+
+    def test_nothing_overflows_with_adversarial_content(self):
+        self.save_profile(self.adversarial_profile())
+        self.run_build()
+        for variant in VARIANTS:
+            for svg in self.svgs(variant):
+                self.assertEqual(overflows(svg.read_text(encoding="utf-8")), [], svg.name)
+
+    def test_b_index_title_stays_left_of_stack_column(self):
+        item = dict(SHORT, title=LONG_TITLE, stack=" · ".join(["PostgreSQL"] * 12))
+        svg = theme_b.index_row(item, 1, "dark")
+        for node in text_nodes(svg, "17"):
+            self.assertLessEqual(float(node.get("x")) + svgkit.text_width(node.text, "mono-600", 17),
+                                 theme_b.W - theme_b.STACK_COL_W - 10)
+        stack_bottom = max(float(n.get("y")) for n in text_nodes(svg, "10.5"))
+        self.assertLess(stack_bottom, float(ET.fromstring(svg).get("height")) - 8)
+
+    def test_b_course_title_does_not_hit_course_label(self):
+        item = {"year": "2025", "course": "Sintaxis y Semántica de los Lenguajes", "title": LONG_TITLE,
+                "highlight": "x", "url": "https://example.com", "extra_links": []}
+        svg = theme_b.course_row(item, 1, "light")
+        label = next(n for n in ET.fromstring(svg).iter(f"{SVG_NS}text") if n.get("text-anchor") == "end")
+        label_left = float(label.get("x")) - svgkit.text_width(label.text, "mono-400", 10, 1)
+        for node in text_nodes(svg, "15.5"):
+            self.assertLess(float(node.get("x")) + svgkit.text_width(node.text, "mono-600", 15.5), label_left - 10)
+
+    def test_a_header_role_wraps_left_of_pinout_chip(self):
+        data = self.adversarial_profile()
+        svg = theme_a.header(data, "light")
+        for node in text_nodes(svg, "18"):
+            self.assertLessEqual(float(node.get("x")) + svgkit.text_width(node.text, "grotesk-400", 18),
+                                 theme_a.HEADER_TEXT_MAX)
+
+    def test_build_without_stats_says_pending_in_every_variant(self):
+        (self.tmp / "data" / "stats.json").unlink()
+        self.run_build()
+        for variant in VARIANTS:
+            self.assertIn("STATS PENDING",
+                          (self.tmp / "assets" / variant / "light" / "telemetry.svg").read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":

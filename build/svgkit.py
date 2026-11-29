@@ -72,10 +72,23 @@ def text_width(text: str, font: str, size: float, spacing: float = 0.0) -> float
 
 
 def wrap(text: str, font: str, size: float, max_width: float, spacing: float = 0.0) -> list[str]:
-    """Greedy word wrap. A word longer than the line goes on its own line."""
+    """Greedy word wrap. A word longer than the line is split by characters."""
     lines: list[str] = []
     current = ""
     for word in text.split():
+        if text_width(word, font, size, spacing) > max_width and len(word) > 1:
+            # split an over-long word by characters; each piece gets its own line
+            if current:
+                lines.append(current)
+                current = ""
+            while text_width(word, font, size, spacing) > max_width and len(word) > 1:
+                cut = len(word) - 1
+                while cut > 1 and text_width(word[:cut], font, size, spacing) > max_width:
+                    cut -= 1
+                lines.append(word[:cut])
+                word = word[cut:]
+            lines.append(word)
+            continue
         candidate = f"{current} {word}" if current else word
         if current and text_width(candidate, font, size, spacing) > max_width:
             lines.append(current)
@@ -99,7 +112,7 @@ def _subset_b64(font: str, chars: str) -> str:
     raw = base64.b64decode((CACHE / f"{font}.woff.b64").read_text(encoding="ascii"))
     ttf = TTFont(io.BytesIO(raw), recalcTimestamp=False)  # stable bytes -> no daily diff noise
     options = subset.Options()
-    options.flavor = "woff"
+    options.flavor = None  # plain TTF: zlib/zlib-ng would compress differently on CI vs Windows
     options.layout_features = ["kern", "liga", "calt"]
     options.name_IDs = []
     options.hinting = False
@@ -107,7 +120,7 @@ def _subset_b64(font: str, chars: str) -> str:
     subsetter.populate(unicodes={ord(c) for c in chars} | {0x20})
     subsetter.subset(ttf)
     out = io.BytesIO()
-    ttf.flavor = "woff"
+    ttf.flavor = None
     ttf.save(out)
     return base64.b64encode(out.getvalue()).decode("ascii")
 
@@ -116,7 +129,7 @@ def _font_face(font: str, chars: str) -> str:
     family, weight = FONT_FAMILY[font]
     return (
         f'@font-face{{font-family:"{family}";font-weight:{weight};font-style:normal;'
-        f"src:url(data:font/woff;base64,{_subset_b64(font, chars)}) format('woff')}}"
+        f"src:url(data:font/ttf;base64,{_subset_b64(font, chars)}) format('truetype')}}"
     )
 
 
@@ -153,9 +166,15 @@ def image_uri(path: Path | str | None, max_w: int, max_h: int) -> str | None:
         path = ROOT / path
     if not path.is_file():
         return None
-    from PIL import Image
+    from PIL import Image, ImageOps, UnidentifiedImageError
 
-    with Image.open(path) as img:
+    try:
+        img = Image.open(path)
+    except (UnidentifiedImageError, OSError):
+        print(f"warning: {path.name} is not an image (export the PDF page as PNG/JPG); using placeholder")
+        return None
+    with img:
+        img = ImageOps.exif_transpose(img)
         img.thumbnail((max_w * 2, max_h * 2))  # 2x for sharp rendering on HiDPI
         buffer = io.BytesIO()
         has_alpha = img.mode in ("RGBA", "LA") or "transparency" in img.info
