@@ -45,7 +45,8 @@ jobs:
           if [ -n "$(git status --porcelain -- data assets README.md variants)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A data assets README.md variants
+            git add -A data assets README.md
+            if [ -d variants ]; then git add -A variants; fi
             git commit -m "chore: actualizar estadísticas"
             git push
           else
