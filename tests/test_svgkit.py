@@ -76,6 +76,17 @@ class DocumentTests(unittest.TestCase):
         self.assertIn("data:font/woff;base64,", doc)
         self.assertIn('"BW Grotesk"', doc)
 
+    def test_output_is_deterministic_across_runs(self):
+        import time
+
+        def render():
+            svgkit._subset_b64.cache_clear()
+            return svgkit.document(100, 20, svgkit.text(0, 10, "Same", "mono-400", 12, "#000"),
+                                   svgkit.font_css("mono-400"), "x")
+        first = render()
+        time.sleep(1.1)  # fontTools stamps head.modified with the current second
+        self.assertEqual(first, render())
+
     def test_fonts_are_subset_to_the_text_used(self):
         full = len((svgkit.CACHE / "grotesk-800.woff.b64").read_text(encoding="ascii"))
         doc = svgkit.document(100, 20, svgkit.text(0, 10, "Braian", "grotesk-800", 12, "#000"),

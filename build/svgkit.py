@@ -97,7 +97,7 @@ def _subset_b64(font: str, chars: str) -> str:
     from fontTools.ttLib import TTFont
 
     raw = base64.b64decode((CACHE / f"{font}.woff.b64").read_text(encoding="ascii"))
-    ttf = TTFont(io.BytesIO(raw))
+    ttf = TTFont(io.BytesIO(raw), recalcTimestamp=False)  # stable bytes -> no daily diff noise
     options = subset.Options()
     options.flavor = "woff"
     options.layout_features = ["kern", "liga", "calt"]

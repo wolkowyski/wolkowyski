@@ -413,10 +413,6 @@
           "slug": "modelcontextprotocol"
         },
         {
-          "name": "Claude",
-          "slug": "claude"
-        },
-        {
           "name": "RAG",
           "slug": null
         }
