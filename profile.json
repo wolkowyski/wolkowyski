@@ -191,6 +191,14 @@
       "extra_links": []
     },
     {
+      "year": "2026",
+      "course": "Bases de Datos",
+      "title": "SQL & relational algebra",
+      "highlight": "39 SQL exercises checked on SQLite and PostgreSQL against hand-computed results, and the relational algebra run on an evaluator of my own. Team of 6.",
+      "url": "https://github.com/wolkowyski/bases-de-datos-sql",
+      "extra_links": []
+    },
+    {
       "year": "2025",
       "course": "Sintaxis y Semántica de los Lenguajes",
       "title": "JSON lexer & parser",
