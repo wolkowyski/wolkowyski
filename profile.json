@@ -192,6 +192,14 @@
     },
     {
       "year": "2026",
+      "course": "Diseño de Sistemas de Información",
+      "title": "UML practice diagrams",
+      "highlight": "Warnier, class, sequence and state diagrams, use case realizations with CRC cards and design patterns, from the class practices. Team of 8, in draw.io.",
+      "url": "https://github.com/wolkowyski/diseno-de-sistemas-2026",
+      "extra_links": []
+    },
+    {
+      "year": "2026",
       "course": "Bases de Datos",
       "title": "SQL & relational algebra",
       "highlight": "39 SQL exercises checked on SQLite and PostgreSQL against hand-computed results, and the relational algebra run on an evaluator of my own. Team of 6.",
