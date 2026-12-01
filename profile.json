@@ -216,9 +216,15 @@
       "year": "2025",
       "course": "Análisis de Sistemas de Información",
       "title": "SquatGym Manager",
-      "highlight": "Our team's requirements spec for a two-branch gym, built as a FastAPI + React app with every requirement traced to code and tests.",
+      "highlight": "Our team's requirements spec for a two-branch gym, built as a FastAPI + React app with every requirement traced to code and tests. In 2026 it gained the member portal from our design course: online payment and the State pattern.",
       "url": "https://github.com/wolkowyski/squatgym-manager",
-      "extra_links": []
+      "extra_links": [
+        {
+          "label": "2026 prototype",
+          "icon": "code",
+          "url": "https://github.com/wolkowyski/SquatGym"
+        }
+      ]
     },
     {
       "year": "2024",

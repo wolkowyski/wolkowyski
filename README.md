@@ -49,7 +49,7 @@
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/TPI-SSL-2024"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-05-link-0.svg"><img src="assets/a/light/course-uni-05-link-0.svg" alt="UNI-05: 2024 version"></picture></a>
+<a href="https://github.com/wolkowyski/TPI-SSL-2024"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-05-link-0.svg"><img src="assets/a/light/course-uni-05-link-0.svg" alt="UNI-05: 2024 version"></picture></a><a href="https://github.com/wolkowyski/SquatGym"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06-link-1.svg"><img src="assets/a/light/course-uni-06-link-1.svg" alt="UNI-06: 2026 prototype"></picture></a>
 </p>
 
 <p align="left">

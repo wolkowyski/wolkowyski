@@ -89,6 +89,10 @@
 </p>
 
 <p align="left">
+<a href="https://github.com/wolkowyski/SquatGym"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006-link-0.svg"><img src="../assets/b/light/course-006-link-0.svg" alt="006: 2026 prototype"></picture></a>
+</p>
+
+<p align="left">
 <a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-007.svg"><img src="../assets/b/light/course-007.svg" alt="Análisis de Sistemas de Información — EcoSys Vitales" width="100%"></picture></a>
 </p>
 
