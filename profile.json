@@ -194,7 +194,7 @@
       "year": "2025",
       "course": "Sintaxis y Semántica de los Lenguajes",
       "title": "JSON lexer & parser",
-      "highlight": "PLY lexer, LALR parser, semantic validation and HTML translation with a Tkinter GUI. Team lead.",
+      "highlight": "PLY lexer, LALR parser, semantic validation and HTML translation with a Tkinter GUI, team of 4.",
       "url": "https://github.com/wolkowyski/TPI-SSL-2025",
       "extra_links": [
         {
