@@ -77,15 +77,35 @@
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/la-conquista-pharo"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-005.svg"><img src="../assets/b/light/course-005.svg" alt="Paradigmas de Programación — La Conquista" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/TPI-SSL-2024"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-004-link-0.svg"><img src="../assets/b/light/course-004-link-0.svg" alt="004: 2024 version"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006.svg"><img src="../assets/b/light/course-006.svg" alt="Algoritmos y Estructuras de Datos — Course archive" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/squatgym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-005.svg"><img src="../assets/b/light/course-005.svg" alt="Análisis de Sistemas de Información — SquatGym Manager" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006-link-0.svg"><img src="../assets/b/light/course-006-link-0.svg" alt="006: Linked lists"></picture></a><a href="https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006-link-1.svg"><img src="../assets/b/light/course-006-link-1.svg" alt="006: Live demo"></picture></a>
+<a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006.svg"><img src="../assets/b/light/course-006.svg" alt="Análisis de Sistemas de Información — EcoSys Vitales" width="100%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/la-conquista-pharo"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-007.svg"><img src="../assets/b/light/course-007.svg" alt="Paradigmas de Programación — La Conquista" width="100%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/paradigmas-haskell-prolog"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-007-link-0.svg"><img src="../assets/b/light/course-007-link-0.svg" alt="007: Haskell &amp; Prolog"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-008.svg"><img src="../assets/b/light/course-008.svg" alt="Algoritmos y Estructuras de Datos — Course archive" width="100%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-008-link-0.svg"><img src="../assets/b/light/course-008-link-0.svg" alt="008: Linked lists"></picture></a><a href="https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-008-link-1.svg"><img src="../assets/b/light/course-008-link-1.svg" alt="008: Live demo"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/seminario-ingreso-2022"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-009.svg"><img src="../assets/b/light/course-009.svg" alt="Seminario de Ingreso — First algorithms" width="100%"></picture></a>
 </p>
 
 <p align="left">

@@ -196,6 +196,28 @@
       "title": "JSON lexer & parser",
       "highlight": "PLY lexer, LALR parser, semantic validation and HTML translation with a Tkinter GUI. Team lead.",
       "url": "https://github.com/wolkowyski/TPI-SSL-2025",
+      "extra_links": [
+        {
+          "label": "2024 version",
+          "icon": "code",
+          "url": "https://github.com/wolkowyski/TPI-SSL-2024"
+        }
+      ]
+    },
+    {
+      "year": "2025",
+      "course": "Análisis de Sistemas de Información",
+      "title": "SquatGym Manager",
+      "highlight": "Our team's requirements spec for a two-branch gym, built as a FastAPI + React app with every requirement traced to code and tests.",
+      "url": "https://github.com/wolkowyski/squatgym-manager",
+      "extra_links": []
+    },
+    {
+      "year": "2024",
+      "course": "Análisis de Sistemas de Información",
+      "title": "EcoSys Vitales",
+      "highlight": "Nursing-home requirements spec built as a Spring Boot + React app: versioned medical records with approvals, 2FA and 33 Testcontainers tests.",
+      "url": "https://github.com/wolkowyski/ecosys-vitales",
       "extra_links": []
     },
     {
@@ -204,7 +226,13 @@
       "title": "La Conquista",
       "highlight": "Turn-based trivia & territory game in Pharo (Smalltalk) with a Morphic UI.",
       "url": "https://github.com/wolkowyski/la-conquista-pharo",
-      "extra_links": []
+      "extra_links": [
+        {
+          "label": "Haskell & Prolog",
+          "icon": "code",
+          "url": "https://github.com/wolkowyski/paradigmas-haskell-prolog"
+        }
+      ]
     },
     {
       "year": "2023–26",
@@ -224,6 +252,14 @@
           "url": "https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"
         }
       ]
+    },
+    {
+      "year": "2022",
+      "course": "Seminario de Ingreso",
+      "title": "First algorithms",
+      "highlight": "The PSeInt exercise guide solved with flowcharts and desk checks, run against the real interpreter in CI.",
+      "url": "https://github.com/wolkowyski/seminario-ingreso-2022",
+      "extra_links": []
     }
   ],
   "certificates": [
