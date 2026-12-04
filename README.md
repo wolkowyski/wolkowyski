@@ -25,19 +25,15 @@
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/squatgym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-04.svg"><img src="assets/a/light/project-be-04.svg" alt="SquatGym Manager (BE-04)" width="33%"></picture></a><a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-05.svg"><img src="assets/a/light/project-be-05.svg" alt="EcoSys Vitales (BE-05)" width="33%"></picture></a><a href="https://github.com/wolkowyski/numa-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01.svg"><img src="assets/a/light/project-sys-01.svg" alt="Monitor NUMA (SYS-01)" width="33%"></picture></a>
+<a href="https://github.com/wolkowyski/squatgym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-04.svg"><img src="assets/a/light/project-be-04.svg" alt="SquatGym Manager (BE-04)" width="33%"></picture></a><a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-05.svg"><img src="assets/a/light/project-be-05.svg" alt="EcoSys Vitales (BE-05)" width="33%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/numa-monitor/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01-link-0.svg"><img src="assets/a/light/project-sys-01-link-0.svg" alt="SYS-01: Releases"></picture></a>
+<a href="https://github.com/wolkowyski/numa-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01.svg"><img src="assets/a/light/project-sys-01.svg" alt="Monitor NUMA (SYS-01)" width="33%"></picture></a><a href="https://github.com/wolkowyski/OpenRGB_Custom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02.svg"><img src="assets/a/light/project-sys-02.svg" alt="OpenRGB · BLEDOM driver (SYS-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-03.svg"><img src="assets/a/light/project-sys-03.svg" alt="KernelFlow (SYS-03)" width="33%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/OpenRGB_Custom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02.svg"><img src="assets/a/light/project-sys-02.svg" alt="OpenRGB · BLEDOM driver (SYS-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-03.svg"><img src="assets/a/light/project-sys-03.svg" alt="KernelFlow (SYS-03)" width="33%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02-link-0.svg"><img src="assets/a/light/project-sys-02-link-0.svg" alt="SYS-02: Windows build"></picture></a>
+<a href="https://github.com/wolkowyski/numa-monitor/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01-link-0.svg"><img src="assets/a/light/project-sys-01-link-0.svg" alt="SYS-01: Releases"></picture></a><a href="https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02-link-1.svg"><img src="assets/a/light/project-sys-02-link-1.svg" alt="SYS-02: Windows build"></picture></a>
 </p>
 
 <p align="left">
