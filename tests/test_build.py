@@ -180,9 +180,13 @@ class CardTests(unittest.TestCase):
 
 class ContentReadmeTests(BuildCase):
     def test_details_only_when_non_featured(self):
+        # independent of the real profile: start with every certificate featured
+        data = self.profile()
+        for cert in data["certificates"]:
+            cert["featured"] = True
+        self.save_profile(data)
         self.run_build("--main", "a")
         self.assertNotIn("<details>", (self.tmp / "README.md").read_text(encoding="utf-8"))
-        data = self.profile()
         data["certificates"][-1]["featured"] = False
         self.save_profile(data)
         self.run_build("--main", "a")

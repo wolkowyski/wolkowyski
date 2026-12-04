@@ -250,7 +250,7 @@
       "year": "2026",
       "hours": null,
       "image": null,
-      "url": null,
+      "url": "https://internship.flyrank.ai/verify/FR-D11-17E5A-519AB?first_name=Braian",
       "featured": true
     },
     {
@@ -259,7 +259,16 @@
       "year": "2026",
       "hours": null,
       "image": null,
-      "url": null,
+      "url": "https://internship.flyrank.ai/verify/FR-D11-C2310-32E8F?first_name=Braian",
+      "featured": true
+    },
+    {
+      "title": "Generative AI Foundations",
+      "issuer": "AWS Academy",
+      "year": "2026",
+      "hours": 12,
+      "image": null,
+      "url": "https://www.credly.com/badges/45460ab6-fbf3-4e7f-88d4-d617ce499073",
       "featured": true
     },
     {
@@ -268,7 +277,7 @@
       "year": "2025",
       "hours": 200,
       "image": null,
-      "url": null,
+      "url": "https://campus-informatorio.chaco.gob.ar/mod/customcert/verify_certificate.php?code=8t2eyH3d4r&qrcode=1",
       "featured": true
     },
     {
@@ -277,7 +286,7 @@
       "year": "2025",
       "hours": 56,
       "image": null,
-      "url": null,
+      "url": "https://campus-informatorio.chaco.gob.ar/mod/customcert/verify_certificate.php?code=xCQI2jhhQb&qrcode=1",
       "featured": true
     },
     {
@@ -287,7 +296,7 @@
       "hours": 16,
       "image": null,
       "url": null,
-      "featured": true
+      "featured": false
     }
   ],
   "stack": [

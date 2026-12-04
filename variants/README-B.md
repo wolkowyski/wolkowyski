@@ -97,12 +97,21 @@
 </p>
 
 <p align="left">
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-01.svg"><img src="../assets/b/light/cert-01.svg" alt="Backend AI Engineering — FlyRank AI" width="33%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-02.svg"><img src="../assets/b/light/cert-02.svg" alt="AI Fluency — FlyRank AI" width="33%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-03.svg"><img src="../assets/b/light/cert-03.svg" alt="Web Development — Informatorio · Chaco" width="33%"></picture>
+<a href="https://internship.flyrank.ai/verify/FR-D11-17E5A-519AB?first_name=Braian"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-01.svg"><img src="../assets/b/light/cert-01.svg" alt="Backend AI Engineering — FlyRank AI" width="33%"></picture></a><a href="https://internship.flyrank.ai/verify/FR-D11-C2310-32E8F?first_name=Braian"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-02.svg"><img src="../assets/b/light/cert-02.svg" alt="AI Fluency — FlyRank AI" width="33%"></picture></a><a href="https://www.credly.com/badges/45460ab6-fbf3-4e7f-88d4-d617ce499073"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-03.svg"><img src="../assets/b/light/cert-03.svg" alt="Generative AI Foundations — AWS Academy" width="33%"></picture></a>
 </p>
 
 <p align="left">
-<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-04.svg"><img src="../assets/b/light/cert-04.svg" alt="Intro to Programming — Informatorio · Chaco" width="33%"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-05.svg"><img src="../assets/b/light/cert-05.svg" alt="Yo puedo programar — Junior Achievement × Microsoft" width="33%"></picture>
+<a href="https://campus-informatorio.chaco.gob.ar/mod/customcert/verify_certificate.php?code=8t2eyH3d4r&amp;qrcode=1"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-04.svg"><img src="../assets/b/light/cert-04.svg" alt="Web Development — Informatorio · Chaco" width="33%"></picture></a><a href="https://campus-informatorio.chaco.gob.ar/mod/customcert/verify_certificate.php?code=xCQI2jhhQb&amp;qrcode=1"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-05.svg"><img src="../assets/b/light/cert-05.svg" alt="Intro to Programming — Informatorio · Chaco" width="33%"></picture></a>
 </p>
+
+<details>
+<summary><b>More credentials (1)</b></summary>
+
+<p align="left">
+<picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/cert-06.svg"><img src="../assets/b/light/cert-06.svg" alt="Yo puedo programar — Junior Achievement × Microsoft" width="33%"></picture>
+</p>
+
+</details>
 
 <p align="left">
 <picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/s05.svg"><img src="../assets/b/light/s05.svg" alt="05 — stack" width="100%"></picture>
