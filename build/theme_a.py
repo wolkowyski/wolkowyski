@@ -641,7 +641,11 @@ def components(profile: dict, stats: dict | None) -> list[tuple[dict, callable]]
         prefix = AREA_CODE[item["area"]]
         counters[prefix] = counters.get(prefix, 0) + 1
         coded.append((item, f"{prefix}-{counters[prefix]:02d}"))
-    _card_rows(add, coded, "project", project_card, project_card_height)
+    # each area starts on its own row, so backend and systems never share one
+    areas = list(dict.fromkeys(item["area"] for item, _ in coded))
+    for area in areas:
+        _card_rows(add, [(it, cd) for it, cd in coded if it["area"] == area],
+                   "project", project_card, project_card_height, tag=f"{area}-")
 
     # §03 coursework
     add("s03", "03 — Coursework", lambda m: section(3, SECTIONS[2], m), "s03", width="100%")
@@ -672,20 +676,20 @@ def components(profile: dict, stats: dict | None) -> list[tuple[dict, callable]]
     return items
 
 
-def _card_rows(add, coded: list, kind: str, render, measure) -> None:
+def _card_rows(add, coded: list, kind: str, render, measure, tag: str = "") -> None:
     for start in range(0, len(coded), 3):
         row = coded[start:start + 3]
         height = max(measure(item) for item, _ in row)
         for item, code in row:
             add(f"{kind}-{code.lower()}", f"{item['title']} ({code})",
                 lambda m, it=item, cd=code, h=height: render(it, m, cd, h),
-                f"{kind}-row-{start}", href=item["url"], width="33%", inline=True)
+                f"{kind}-row-{tag}{start}", href=item["url"], width="33%", inline=True)
         extras = [(code, link) for item, code in row for link in item.get("extra_links", [])]
         for n, (code, link) in enumerate(extras):
             pill = {"id": f"{code}-{n}", "label": f"{code} · {link['label']}", "url": link["url"],
                     "area": next(it for it, cd in row if cd == code).get("area", "university")}
             add(f"{kind}-{code.lower()}-link-{n}", f"{code}: {link['label']}",
-                lambda m, pl=pill: link_pill(pl, m), f"{kind}-links-{start}", href=link["url"], inline=True)
+                lambda m, pl=pill: link_pill(pl, m), f"{kind}-links-{tag}{start}", href=link["url"], inline=True)
 
 
 def render_all(profile: dict, stats: dict | None, out_dir: Path) -> list[dict]:
