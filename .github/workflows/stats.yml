@@ -35,7 +35,7 @@ jobs:
       - name: Fetch stats (keeps the previous file on any error)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python build/stats.py --login wolkowyski --out data/stats.json --exclude-languages-of OpenRGB_Custom
+        run: python build/stats.py --login wolkowyski --out data/stats.json --exclude-languages-of OpenRGB_Custom algoritmos-y-estructuras-de-datos
 
       - name: Build SVGs and READMEs
         run: python build/build.py

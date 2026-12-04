@@ -21,15 +21,23 @@
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/numa-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01.svg"><img src="assets/a/light/project-sys-01.svg" alt="Monitor NUMA (SYS-01)" width="33%"></picture></a><a href="https://github.com/wolkowyski/OpenRGB_Custom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02.svg"><img src="assets/a/light/project-sys-02.svg" alt="OpenRGB · BLEDOM driver (SYS-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-01.svg"><img src="assets/a/light/project-be-01.svg" alt="Idempotency &amp; Concurrency (BE-01)" width="33%"></picture></a>
+<a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-01.svg"><img src="assets/a/light/project-be-01.svg" alt="Idempotency &amp; Concurrency (BE-01)" width="33%"></picture></a><a href="https://github.com/wolkowyski/competitor-watch-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-02.svg"><img src="assets/a/light/project-be-02.svg" alt="CompetitorWatch API (BE-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/inventario-electromisiones"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-03.svg"><img src="assets/a/light/project-be-03.svg" alt="Inventario Electromisiones (BE-03)" width="33%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/numa-monitor/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01-link-0.svg"><img src="assets/a/light/project-sys-01-link-0.svg" alt="SYS-01: Releases"></picture></a><a href="https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02-link-1.svg"><img src="assets/a/light/project-sys-02-link-1.svg" alt="SYS-02: Windows build"></picture></a>
+<a href="https://github.com/wolkowyski/squatgym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-04.svg"><img src="assets/a/light/project-be-04.svg" alt="SquatGym Manager (BE-04)" width="33%"></picture></a><a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-05.svg"><img src="assets/a/light/project-be-05.svg" alt="EcoSys Vitales (BE-05)" width="33%"></picture></a><a href="https://github.com/wolkowyski/numa-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01.svg"><img src="assets/a/light/project-sys-01.svg" alt="Monitor NUMA (SYS-01)" width="33%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/competitor-watch-api"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-02.svg"><img src="assets/a/light/project-be-02.svg" alt="CompetitorWatch API (BE-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-03.svg"><img src="assets/a/light/project-sys-03.svg" alt="KernelFlow (SYS-03)" width="33%"></picture></a><a href="https://github.com/wolkowyski/inventario-electromisiones"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-be-03.svg"><img src="assets/a/light/project-be-03.svg" alt="Inventario Electromisiones (BE-03)" width="33%"></picture></a>
+<a href="https://github.com/wolkowyski/numa-monitor/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-01-link-0.svg"><img src="assets/a/light/project-sys-01-link-0.svg" alt="SYS-01: Releases"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/OpenRGB_Custom"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02.svg"><img src="assets/a/light/project-sys-02.svg" alt="OpenRGB · BLEDOM driver (SYS-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-03.svg"><img src="assets/a/light/project-sys-03.svg" alt="KernelFlow (SYS-03)" width="33%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/project-sys-02-link-0.svg"><img src="assets/a/light/project-sys-02-link-0.svg" alt="SYS-02: Windows build"></picture></a>
 </p>
 
 <p align="left">
@@ -37,35 +45,15 @@
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-01.svg"><img src="assets/a/light/course-uni-01.svg" alt="Idempotency &amp; Concurrency research (UNI-01)" width="33%"></picture></a><a href="https://github.com/FRRe-DS/2026-02-TPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-02.svg"><img src="assets/a/light/course-uni-02.svg" alt="Team TPI · mobility platform (UNI-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-03.svg"><img src="assets/a/light/course-uni-03.svg" alt="KernelFlow (UNI-03)" width="33%"></picture></a>
+<a href="https://github.com/FRRe-DS/2026-02-TPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-01.svg"><img src="assets/a/light/course-uni-01.svg" alt="Team TPI · mobility platform (UNI-01)" width="33%"></picture></a><a href="https://github.com/wolkowyski/diseno-de-sistemas-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-02.svg"><img src="assets/a/light/course-uni-02.svg" alt="UML practice diagrams (UNI-02)" width="33%"></picture></a><a href="https://github.com/wolkowyski/bases-de-datos-sql"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-03.svg"><img src="assets/a/light/course-uni-03.svg" alt="SQL &amp; relational algebra (UNI-03)" width="33%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/tp-investigacion-grupo2-ds"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-01-link-0.svg"><img src="assets/a/light/course-uni-01-link-0.svg" alt="UNI-01: Terminal version"></picture></a>
+<a href="https://github.com/wolkowyski/TPI-SSL-2025"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-04.svg"><img src="assets/a/light/course-uni-04.svg" alt="JSON lexer &amp; parser (UNI-04)" width="33%"></picture></a><a href="https://github.com/wolkowyski/la-conquista-pharo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-05.svg"><img src="assets/a/light/course-uni-05.svg" alt="La Conquista (UNI-05)" width="33%"></picture></a><a href="https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06.svg"><img src="assets/a/light/course-uni-06.svg" alt="Course archive (UNI-06)" width="33%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/diseno-de-sistemas-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-04.svg"><img src="assets/a/light/course-uni-04.svg" alt="UML practice diagrams (UNI-04)" width="33%"></picture></a><a href="https://github.com/wolkowyski/bases-de-datos-sql"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-05.svg"><img src="assets/a/light/course-uni-05.svg" alt="SQL &amp; relational algebra (UNI-05)" width="33%"></picture></a><a href="https://github.com/wolkowyski/TPI-SSL-2025"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06.svg"><img src="assets/a/light/course-uni-06.svg" alt="JSON lexer &amp; parser (UNI-06)" width="33%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/TPI-SSL-2024"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06-link-0.svg"><img src="assets/a/light/course-uni-06-link-0.svg" alt="UNI-06: 2024 version"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/squatgym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-07.svg"><img src="assets/a/light/course-uni-07.svg" alt="SquatGym Manager (UNI-07)" width="33%"></picture></a><a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-08.svg"><img src="assets/a/light/course-uni-08.svg" alt="EcoSys Vitales (UNI-08)" width="33%"></picture></a><a href="https://github.com/wolkowyski/la-conquista-pharo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-09.svg"><img src="assets/a/light/course-uni-09.svg" alt="La Conquista (UNI-09)" width="33%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/SquatGym"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-07-link-0.svg"><img src="assets/a/light/course-uni-07-link-0.svg" alt="UNI-07: 2026 prototype"></picture></a><a href="https://github.com/wolkowyski/paradigmas-haskell-prolog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-09-link-1.svg"><img src="assets/a/light/course-uni-09-link-1.svg" alt="UNI-09: Haskell &amp; Prolog"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-10.svg"><img src="assets/a/light/course-uni-10.svg" alt="Course archive (UNI-10)" width="33%"></picture></a><a href="https://github.com/wolkowyski/seminario-ingreso-2022"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-11.svg"><img src="assets/a/light/course-uni-11.svg" alt="First algorithms (UNI-11)" width="33%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-10-link-0.svg"><img src="assets/a/light/course-uni-10-link-0.svg" alt="UNI-10: Linked lists"></picture></a><a href="https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-10-link-1.svg"><img src="assets/a/light/course-uni-10-link-1.svg" alt="UNI-10: Live demo"></picture></a>
+<a href="https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/course-uni-06-link-0.svg"><img src="assets/a/light/course-uni-06-link-0.svg" alt="UNI-06: Live demo"></picture></a>
 </p>
 
 <p align="left">

@@ -19,7 +19,7 @@
         "area": "systems"
       },
       {
-        "label": "UTN FRRe · 3RD YEAR",
+        "label": "UTN FRRe · 4TH YEAR",
         "area": "university"
       }
     ],
@@ -78,6 +78,76 @@
   ],
   "projects": [
     {
+      "title": "Idempotency & Concurrency",
+      "area": "backend",
+      "description": "Idempotency-Key header with request replay, plus pessimistic locking that prevents double bookings under concurrent requests. Verified against PostgreSQL in CI.",
+      "stack": "Java 21 · Spring Boot · PostgreSQL · Docker",
+      "url": "https://github.com/wolkowyski/demo-idempotencia-concurrencia",
+      "image": null,
+      "extra_links": [],
+      "figure": [
+        "CLIENT",
+        "API",
+        "POSTGRES"
+      ]
+    },
+    {
+      "title": "CompetitorWatch API",
+      "area": "backend",
+      "description": "Competitor catalog ingestion & pricing API: signed expiring JWTs, polite paginated scraping, disk cache and idempotent upserts. ~40 ms from cache.",
+      "stack": "FastAPI · SQLite · PyJWT · pytest",
+      "url": "https://github.com/wolkowyski/competitor-watch-api",
+      "image": null,
+      "extra_links": [],
+      "figure": [
+        "SITE",
+        "SCRAPER",
+        "SQLITE"
+      ]
+    },
+    {
+      "title": "Inventario Electromisiones",
+      "area": "backend",
+      "description": "Built for a real client's PrestaShop store: catalog extractor with a desktop GUI, concurrent fetching, change tracking between runs and PDF/CSV export.",
+      "stack": "Python · Tkinter · BeautifulSoup",
+      "url": "https://github.com/wolkowyski/inventario-electromisiones",
+      "image": null,
+      "extra_links": [],
+      "figure": [
+        "SHOP",
+        "EXTRACT",
+        "PDF·CSV"
+      ]
+    },
+    {
+      "title": "SquatGym Manager",
+      "area": "backend",
+      "description": "Management system for a two-branch gym: members, fees, check-in, classes and kiosk. Built from our IEEE 830 spec, with every requirement traced to code and tests.",
+      "stack": "FastAPI · PostgreSQL · React · Docker",
+      "url": "https://github.com/wolkowyski/squatgym-manager",
+      "image": null,
+      "extra_links": [],
+      "figure": [
+        "REACT",
+        "FASTAPI",
+        "POSTGRES"
+      ]
+    },
+    {
+      "title": "EcoSys Vitales",
+      "area": "backend",
+      "description": "Nursing-home management: versioned medical records with approval of sensitive changes, kitchen, inventory and fees. 2FA and 33 Testcontainers tests.",
+      "stack": "Java · Spring Boot · PostgreSQL · React",
+      "url": "https://github.com/wolkowyski/ecosys-vitales",
+      "image": null,
+      "extra_links": [],
+      "figure": [
+        "REACT",
+        "SPRING",
+        "POSTGRES"
+      ]
+    },
+    {
       "title": "Monitor NUMA",
       "area": "systems",
       "description": "Live RAM and CPU per NUMA node for Windows and Linux, including the memory-only nodes Task Manager hides. History charts, topology view and CSV recording.",
@@ -108,34 +178,6 @@
       ]
     },
     {
-      "title": "Idempotency & Concurrency",
-      "area": "backend",
-      "description": "Idempotency-Key header with request replay, plus pessimistic locking that prevents double bookings under concurrent requests. Verified against PostgreSQL in CI.",
-      "stack": "Java 21 · Spring Boot · PostgreSQL · Docker",
-      "url": "https://github.com/wolkowyski/demo-idempotencia-concurrencia",
-      "image": null,
-      "extra_links": [],
-      "figure": [
-        "CLIENT",
-        "API",
-        "POSTGRES"
-      ]
-    },
-    {
-      "title": "CompetitorWatch API",
-      "area": "backend",
-      "description": "Competitor catalog ingestion & pricing API: signed expiring JWTs, polite paginated scraping, disk cache and idempotent upserts. ~40 ms from cache.",
-      "stack": "FastAPI · SQLite · PyJWT · pytest",
-      "url": "https://github.com/wolkowyski/competitor-watch-api",
-      "image": null,
-      "extra_links": [],
-      "figure": [
-        "SITE",
-        "SCRAPER",
-        "SQLITE"
-      ]
-    },
-    {
       "title": "KernelFlow",
       "area": "systems",
       "description": "OS simulator: MVT memory with Best-Fit and preemptive SRTF scheduling, checked step by step against a reference simulator over 800 random batches.",
@@ -143,51 +185,15 @@
       "url": "https://github.com/wolkowyski/KernelFlow-SO-Grupo15",
       "image": null,
       "extra_links": []
-    },
-    {
-      "title": "Inventario Electromisiones",
-      "area": "backend",
-      "description": "PrestaShop catalog extractor with a desktop GUI, concurrent fetching, change tracking between runs and PDF/CSV export.",
-      "stack": "Python · Tkinter · BeautifulSoup",
-      "url": "https://github.com/wolkowyski/inventario-electromisiones",
-      "image": null,
-      "extra_links": [],
-      "figure": [
-        "SHOP",
-        "EXTRACT",
-        "PDF·CSV"
-      ]
     }
   ],
   "coursework": [
     {
       "year": "2026",
       "course": "Desarrollo de Software",
-      "title": "Idempotency & Concurrency research",
-      "highlight": "The same five cases as a Spring Boot API and as a step-by-step Python demo with real threads.",
-      "url": "https://github.com/wolkowyski/demo-idempotencia-concurrencia",
-      "extra_links": [
-        {
-          "label": "Terminal version",
-          "icon": "terminal",
-          "url": "https://github.com/wolkowyski/tp-investigacion-grupo2-ds"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "course": "Desarrollo de Software",
       "title": "Team TPI · mobility platform",
       "highlight": "Built by the whole course; module M3 applies the idempotency and locking from the research demo.",
       "url": "https://github.com/FRRe-DS/2026-02-TPI",
-      "extra_links": []
-    },
-    {
-      "year": "2026",
-      "course": "Sistemas Operativos",
-      "title": "KernelFlow",
-      "highlight": "MVT + Best-Fit + SRTF simulator, team of 7.",
-      "url": "https://github.com/wolkowyski/KernelFlow-SO-Grupo15",
       "extra_links": []
     },
     {
@@ -212,34 +218,6 @@
       "title": "JSON lexer & parser",
       "highlight": "PLY lexer, LALR parser, semantic validation and HTML translation with a Tkinter GUI, team of 4.",
       "url": "https://github.com/wolkowyski/TPI-SSL-2025",
-      "extra_links": [
-        {
-          "label": "2024 version",
-          "icon": "code",
-          "url": "https://github.com/wolkowyski/TPI-SSL-2024"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "course": "Análisis de Sistemas de Información",
-      "title": "SquatGym Manager",
-      "highlight": "Our team's requirements spec for a two-branch gym, built as a FastAPI + React app with every requirement traced to code and tests. In 2026 it gained the member portal from our design course: online payment and the State pattern.",
-      "url": "https://github.com/wolkowyski/squatgym-manager",
-      "extra_links": [
-        {
-          "label": "2026 prototype",
-          "icon": "code",
-          "url": "https://github.com/wolkowyski/SquatGym"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "course": "Análisis de Sistemas de Información",
-      "title": "EcoSys Vitales",
-      "highlight": "Nursing-home requirements spec built as a Spring Boot + React app: versioned medical records with approvals, 2FA and 33 Testcontainers tests.",
-      "url": "https://github.com/wolkowyski/ecosys-vitales",
       "extra_links": []
     },
     {
@@ -248,13 +226,7 @@
       "title": "La Conquista",
       "highlight": "Turn-based trivia & territory game in Pharo (Smalltalk) with a Morphic UI.",
       "url": "https://github.com/wolkowyski/la-conquista-pharo",
-      "extra_links": [
-        {
-          "label": "Haskell & Prolog",
-          "icon": "code",
-          "url": "https://github.com/wolkowyski/paradigmas-haskell-prolog"
-        }
-      ]
+      "extra_links": []
     },
     {
       "year": "2023–26",
@@ -264,24 +236,11 @@
       "url": "https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos",
       "extra_links": [
         {
-          "label": "Linked lists",
-          "icon": "code",
-          "url": "https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"
-        },
-        {
           "label": "Live demo",
           "icon": "play",
           "url": "https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"
         }
       ]
-    },
-    {
-      "year": "2022",
-      "course": "Seminario de Ingreso",
-      "title": "First algorithms",
-      "highlight": "The PSeInt exercise guide solved with flowcharts and desk checks, run against the real interpreter in CI.",
-      "url": "https://github.com/wolkowyski/seminario-ingreso-2022",
-      "extra_links": []
     }
   ],
   "certificates": [
@@ -427,16 +386,8 @@
           "slug": "qt"
         },
         {
-          "name": "Bluetooth LE",
-          "slug": "bluetooth"
-        },
-        {
           "name": "Linux",
           "slug": "linux"
-        },
-        {
-          "name": "Windows",
-          "slug": null
         }
       ]
     },

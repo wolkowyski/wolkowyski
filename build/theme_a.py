@@ -541,16 +541,15 @@ def telemetry(stats: dict | None, mode: str) -> str:
         return document(W, h, body, font_css(*FONTS_MONO), "Telemetry pending")
 
     body = []
-    # readouts
+    # readouts: only figures that describe the work itself (no stars, no streaks)
     readouts = [
         (stats["contributions_last_year"], "CONTRIBUTIONS · 12 MO", p["backend"]),
         (stats["public_repos"], "PUBLIC REPOSITORIES", p["university"]),
-        (stats["stars"], "STARS EARNED", p["systems"]),
-        (stats["current_streak"], f"DAY STREAK · BEST {stats['longest_streak']}", p["ok"]),
     ]
-    rw = (W - 3 * 12) / 4
+    gap = 12
+    rw = (W - (len(readouts) - 1) * gap) / len(readouts)
     for i, (value, label, c) in enumerate(readouts):
-        x = i * (rw + 12)
+        x = i * (rw + gap)
         body.append(
             f'<g class="rise d{i + 1}"><rect x="{x + .5:.1f}" y=".5" width="{rw - 1:.1f}" height="104" rx="3" fill="{p["paper"]}" stroke="{p["rule"]}"/>'
             f'<rect x="{x:.1f}" y="0" width="4" height="105" fill="{c}"/>'
@@ -603,7 +602,7 @@ def telemetry(stats: dict | None, mode: str) -> str:
     body.append(f'<circle class="pulse" cx="{W - 8}" cy="{y - 4}" r="4" fill="{p["ok"]}"/>')
     body.append(text(W - 20, y, "LIVE · REFRESHED DAILY", "mono-600", 10, p["ok"], anchor="end", spacing=2))
     return document(W, int(y + 8), "".join(body), font_css(*FONTS_ALL),
-                    f"{stats['contributions_last_year']} contributions in the last year, {stats['public_repos']} public repositories, {stats['stars']} stars")
+                    f"{stats['contributions_last_year']} contributions in the last year, {stats['public_repos']} public repositories")
 
 
 def _weekday(iso: str) -> int:

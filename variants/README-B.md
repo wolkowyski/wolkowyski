@@ -21,35 +21,43 @@
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/numa-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-001.svg"><img src="../assets/b/light/row-001.svg" alt="001 Monitor NUMA" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-001.svg"><img src="../assets/b/light/row-001.svg" alt="001 Idempotency &amp; Concurrency" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/numa-monitor/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-001-link-0.svg"><img src="../assets/b/light/row-001-link-0.svg" alt="001: Releases"></picture></a>
+<a href="https://github.com/wolkowyski/competitor-watch-api"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-002.svg"><img src="../assets/b/light/row-002.svg" alt="002 CompetitorWatch API" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/OpenRGB_Custom"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-002.svg"><img src="../assets/b/light/row-002.svg" alt="002 OpenRGB · BLEDOM driver" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/inventario-electromisiones"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-003.svg"><img src="../assets/b/light/row-003.svg" alt="003 Inventario Electromisiones" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-002-link-0.svg"><img src="../assets/b/light/row-002-link-0.svg" alt="002: Windows build"></picture></a>
+<a href="https://github.com/wolkowyski/squatgym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-004.svg"><img src="../assets/b/light/row-004.svg" alt="004 SquatGym Manager" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-003.svg"><img src="../assets/b/light/row-003.svg" alt="003 Idempotency &amp; Concurrency" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-005.svg"><img src="../assets/b/light/row-005.svg" alt="005 EcoSys Vitales" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/competitor-watch-api"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-004.svg"><img src="../assets/b/light/row-004.svg" alt="004 CompetitorWatch API" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/numa-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-006.svg"><img src="../assets/b/light/row-006.svg" alt="006 Monitor NUMA" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-005.svg"><img src="../assets/b/light/row-005.svg" alt="005 KernelFlow" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/numa-monitor/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-006-link-0.svg"><img src="../assets/b/light/row-006-link-0.svg" alt="006: Releases"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/inventario-electromisiones"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-006.svg"><img src="../assets/b/light/row-006.svg" alt="006 Inventario Electromisiones" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/OpenRGB_Custom"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-007.svg"><img src="../assets/b/light/row-007.svg" alt="007 OpenRGB · BLEDOM driver" width="100%"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/OpenRGB_Custom/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-007-link-0.svg"><img src="../assets/b/light/row-007-link-0.svg" alt="007: Windows build"></picture></a>
+</p>
+
+<p align="left">
+<a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/row-008.svg"><img src="../assets/b/light/row-008.svg" alt="008 KernelFlow" width="100%"></picture></a>
 </p>
 
 <p align="left">
@@ -57,67 +65,31 @@
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/demo-idempotencia-concurrencia"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-001.svg"><img src="../assets/b/light/course-001.svg" alt="Desarrollo de Software — Idempotency &amp; Concurrency research" width="100%"></picture></a>
+<a href="https://github.com/FRRe-DS/2026-02-TPI"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-001.svg"><img src="../assets/b/light/course-001.svg" alt="Desarrollo de Software — Team TPI · mobility platform" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/tp-investigacion-grupo2-ds"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-001-link-0.svg"><img src="../assets/b/light/course-001-link-0.svg" alt="001: Terminal version"></picture></a>
+<a href="https://github.com/wolkowyski/diseno-de-sistemas-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-002.svg"><img src="../assets/b/light/course-002.svg" alt="Diseño de Sistemas de Información — UML practice diagrams" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/FRRe-DS/2026-02-TPI"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-002.svg"><img src="../assets/b/light/course-002.svg" alt="Desarrollo de Software — Team TPI · mobility platform" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/bases-de-datos-sql"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-003.svg"><img src="../assets/b/light/course-003.svg" alt="Bases de Datos — SQL &amp; relational algebra" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/KernelFlow-SO-Grupo15"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-003.svg"><img src="../assets/b/light/course-003.svg" alt="Sistemas Operativos — KernelFlow" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/TPI-SSL-2025"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-004.svg"><img src="../assets/b/light/course-004.svg" alt="Sintaxis y Semántica de los Lenguajes — JSON lexer &amp; parser" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/diseno-de-sistemas-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-004.svg"><img src="../assets/b/light/course-004.svg" alt="Diseño de Sistemas de Información — UML practice diagrams" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/la-conquista-pharo"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-005.svg"><img src="../assets/b/light/course-005.svg" alt="Paradigmas de Programación — La Conquista" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/bases-de-datos-sql"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-005.svg"><img src="../assets/b/light/course-005.svg" alt="Bases de Datos — SQL &amp; relational algebra" width="100%"></picture></a>
+<a href="https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006.svg"><img src="../assets/b/light/course-006.svg" alt="Algoritmos y Estructuras de Datos — Course archive" width="100%"></picture></a>
 </p>
 
 <p align="left">
-<a href="https://github.com/wolkowyski/TPI-SSL-2025"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006.svg"><img src="../assets/b/light/course-006.svg" alt="Sintaxis y Semántica de los Lenguajes — JSON lexer &amp; parser" width="100%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/TPI-SSL-2024"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006-link-0.svg"><img src="../assets/b/light/course-006-link-0.svg" alt="006: 2024 version"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/squatgym-manager"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-007.svg"><img src="../assets/b/light/course-007.svg" alt="Análisis de Sistemas de Información — SquatGym Manager" width="100%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/SquatGym"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-007-link-0.svg"><img src="../assets/b/light/course-007-link-0.svg" alt="007: 2026 prototype"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/ecosys-vitales"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-008.svg"><img src="../assets/b/light/course-008.svg" alt="Análisis de Sistemas de Información — EcoSys Vitales" width="100%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/la-conquista-pharo"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-009.svg"><img src="../assets/b/light/course-009.svg" alt="Paradigmas de Programación — La Conquista" width="100%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/paradigmas-haskell-prolog"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-009-link-0.svg"><img src="../assets/b/light/course-009-link-0.svg" alt="009: Haskell &amp; Prolog"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/algoritmos-y-estructuras-de-datos"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-010.svg"><img src="../assets/b/light/course-010.svg" alt="Algoritmos y Estructuras de Datos — Course archive" width="100%"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/listas-enlazadas-paso-a-paso"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-010-link-0.svg"><img src="../assets/b/light/course-010-link-0.svg" alt="010: Linked lists"></picture></a><a href="https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-010-link-1.svg"><img src="../assets/b/light/course-010-link-1.svg" alt="010: Live demo"></picture></a>
-</p>
-
-<p align="left">
-<a href="https://github.com/wolkowyski/seminario-ingreso-2022"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-011.svg"><img src="../assets/b/light/course-011.svg" alt="Seminario de Ingreso — First algorithms" width="100%"></picture></a>
+<a href="https://wolkowyski.github.io/listas-enlazadas-paso-a-paso/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/course-006-link-0.svg"><img src="../assets/b/light/course-006-link-0.svg" alt="006: Live demo"></picture></a>
 </p>
 
 <p align="left">
