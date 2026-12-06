@@ -207,6 +207,21 @@ class ContentReadmeTests(BuildCase):
         light = {p.stem for p in (self.tmp / "assets" / "a" / "light").glob("cert-*.svg")}
         self.assertEqual(len(light), len(self.profile()["certificates"]))
 
+    def test_card_alt_text_carries_title_stack_and_description(self):
+        # a screen reader or a broken image still gets the whole card, not just its title
+        profile = self.profile()
+        for variant in VARIANTS:
+            self.run_build("--main", variant)
+            alts = re.findall(r'alt="([^"]*)"', (self.tmp / "README.md").read_text(encoding="utf-8"))
+            for item in profile["projects"]:
+                parts = [item["title"], item["stack"], item["description"]]
+                self.assertTrue(any(all(build.readme.esc(p) in alt for p in parts) for alt in alts),
+                                f"{variant}: no full alt for {item['title']}")
+            for item in profile["coursework"]:
+                parts = [item["title"], item["course"], item["highlight"]]
+                self.assertTrue(any(all(build.readme.esc(p) in alt for p in parts) for alt in alts),
+                                f"{variant}: no full alt for {item['title']}")
+
 
 LONG_TITLE = "Distributed rate limiter and idempotent payment gateway with exactly-once semantics"
 
