@@ -56,6 +56,26 @@ def esc(s: object) -> str:
     )
 
 
+def card_alt(item: dict, label: str) -> str:
+    """Alt text for a project or coursework card: what the image says, in one sentence.
+
+    Projects carry a stack and a description; coursework carries a course, a year and a
+    highlight. Missing fields are skipped, so the alt never shows an empty slot.
+    """
+    if "course" in item:
+        context = ", ".join(str(item[k]) for k in ("course", "year") if item.get(k))
+        detail = item.get("highlight", "")
+    else:
+        context = item.get("stack", "")
+        detail = item.get("description", "")
+    alt = f"{item['title']} ({label})"
+    if context:
+        alt += f" · {context}"
+    if detail:
+        alt += f". {detail}"
+    return alt
+
+
 @lru_cache(maxsize=None)
 def _metrics(font: str) -> dict:
     data = json.loads((CACHE / f"{font}.json").read_text(encoding="utf-8"))

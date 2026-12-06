@@ -9,7 +9,7 @@ import zlib
 from datetime import date
 from pathlib import Path
 
-from svgkit import document, font_css, image_uri, text, text_width, wrap
+from svgkit import card_alt, document, font_css, image_uri, text, text_width, wrap
 
 VARIANT = "b"
 W = 1000
@@ -390,7 +390,7 @@ def components(profile: dict, stats: dict | None) -> list[tuple[dict, callable]]
 
     add("s02", "02 — projects", lambda m: section(2, SECTIONS[1], m), "s02", width="100%")
     for n, item in enumerate(profile["projects"], start=1):
-        add(f"row-{n:03d}", f"{n:03d} {item['title']}", lambda m, it=item, k=n: index_row(it, k, m),
+        add(f"row-{n:03d}", card_alt(item, f"{n:03d}"), lambda m, it=item, k=n: index_row(it, k, m),
             f"row-{n}", href=item["url"], width="100%")
         for j, link in enumerate(item.get("extra_links", [])):
             add(f"row-{n:03d}-link-{j}", f"{n:03d}: {link['label']}",
@@ -399,7 +399,7 @@ def components(profile: dict, stats: dict | None) -> list[tuple[dict, callable]]
 
     add("s03", "03 — coursework", lambda m: section(3, SECTIONS[2], m), "s03", width="100%")
     for n, item in enumerate(profile["coursework"], start=1):
-        add(f"course-{n:03d}", f"{item['course']} — {item['title']}", lambda m, it=item, k=n: course_row(it, k, m),
+        add(f"course-{n:03d}", card_alt(item, f"{n:03d}"), lambda m, it=item, k=n: course_row(it, k, m),
             f"course-{n}", href=item["url"], width="100%")
         for j, link in enumerate(item.get("extra_links", [])):
             add(f"course-{n:03d}-link-{j}", f"{n:03d}: {link['label']}",

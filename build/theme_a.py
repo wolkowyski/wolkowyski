@@ -8,7 +8,7 @@ from __future__ import annotations
 from datetime import date
 from pathlib import Path
 
-from svgkit import document, esc, font_css, text, text_width, wrap
+from svgkit import card_alt, document, esc, font_css, text, text_width, wrap
 
 VARIANT = "a"
 W = 1000
@@ -681,7 +681,7 @@ def _card_rows(add, coded: list, kind: str, render, measure, tag: str = "") -> N
         row = coded[start:start + 3]
         height = max(measure(item) for item, _ in row)
         for item, code in row:
-            add(f"{kind}-{code.lower()}", f"{item['title']} ({code})",
+            add(f"{kind}-{code.lower()}", card_alt(item, code),
                 lambda m, it=item, cd=code, h=height: render(it, m, cd, h),
                 f"{kind}-row-{tag}{start}", href=item["url"], width="33%", inline=True)
         extras = [(code, link) for item, code in row for link in item.get("extra_links", [])]
