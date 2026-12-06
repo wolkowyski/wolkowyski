@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T09:28:11+00:00",
+ "generated_at": "2026-12-06T15:40:17+00:00",
  "contributions_last_year": 441,
  "public_repos": 20,
  "stars": 1,
@@ -8,27 +8,27 @@
  "languages": [
   {
    "name": "Python",
-   "pct": 46.2
+   "pct": 46.0
   },
   {
    "name": "TypeScript",
-   "pct": 15.3
+   "pct": 15.2
   },
   {
    "name": "Java",
-   "pct": 13.7
+   "pct": 13.6
   },
   {
    "name": "Rust",
-   "pct": 9.3
+   "pct": 9.2
   },
   {
    "name": "JavaScript",
-   "pct": 5.2
+   "pct": 5.6
   },
   {
    "name": "Other",
-   "pct": 10.3
+   "pct": 10.4
   }
  ],
  "calendar": [
