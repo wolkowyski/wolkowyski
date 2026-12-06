@@ -43,7 +43,7 @@
         "area": "systems"
       }
     ],
-    "cv": null
+    "cv": "https://wolkowyski.github.io/cv/braian-wolkowyski-cv-en.pdf"
   },
   "whoami": {
     "media": null,
@@ -94,7 +94,7 @@
     {
       "title": "CompetitorWatch API",
       "area": "backend",
-      "description": "Competitor catalog ingestion & pricing API: signed expiring JWTs, polite paginated scraping, disk cache and idempotent upserts. ~40 ms from cache.",
+      "description": "Competitor catalog ingestion & pricing API: signed expiring JWTs, polite paginated scraping, disk cache and idempotent upserts.",
       "stack": "FastAPI · SQLite · PyJWT · pytest",
       "url": "https://github.com/wolkowyski/competitor-watch-api",
       "image": null,
@@ -136,7 +136,7 @@
     {
       "title": "EcoSys Vitales",
       "area": "backend",
-      "description": "Nursing-home management: versioned medical records with approval of sensitive changes, kitchen, inventory and fees. 2FA and 33 Testcontainers tests.",
+      "description": "Nursing-home management: versioned medical records with approval of sensitive changes, kitchen, inventory and fees. 2FA and 30 integration tests on Testcontainers.",
       "stack": "Java · Spring Boot · PostgreSQL · React",
       "url": "https://github.com/wolkowyski/ecosys-vitales",
       "image": null,
@@ -263,6 +263,15 @@
       "featured": true
     },
     {
+      "title": "Anthropic Academy · 20 courses",
+      "issuer": "Anthropic",
+      "year": "2026",
+      "hours": null,
+      "image": null,
+      "url": "https://wolkowyski.github.io/#academy",
+      "featured": true
+    },
+    {
       "title": "Generative AI Foundations",
       "issuer": "AWS Academy",
       "year": "2026",
@@ -287,7 +296,7 @@
       "hours": 56,
       "image": null,
       "url": "https://campus-informatorio.chaco.gob.ar/mod/customcert/verify_certificate.php?code=xCQI2jhhQb&qrcode=1",
-      "featured": true
+      "featured": false
     },
     {
       "title": "Yo puedo programar",
