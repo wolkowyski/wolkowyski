@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://wolkowyski.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/badge-portfolio.svg"><img src="../assets/b/light/badge-portfolio.svg" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/wolkowyski/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/badge-linkedin.svg"><img src="../assets/b/light/badge-linkedin.svg" alt="LinkedIn"></picture></a><a href="mailto:braianwolkowyski2005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/badge-email.svg"><img src="../assets/b/light/badge-email.svg" alt="Email"></picture></a>
+<a href="https://wolkowyski.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/badge-portfolio.svg"><img src="../assets/b/light/badge-portfolio.svg" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/wolkowyski/"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/badge-linkedin.svg"><img src="../assets/b/light/badge-linkedin.svg" alt="LinkedIn"></picture></a><a href="mailto:braianwolkowyski2005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/badge-email.svg"><img src="../assets/b/light/badge-email.svg" alt="Email"></picture></a><a href="https://wolkowyski.github.io/cv/braian-wolkowyski-cv-en.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="../assets/b/dark/badge-cv.svg"><img src="../assets/b/light/badge-cv.svg" alt="Resume"></picture></a>
 </p>
 
 <p align="left">

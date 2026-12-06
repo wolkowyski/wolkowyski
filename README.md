@@ -5,7 +5,7 @@
 </p>
 
 <p align="left">
-<a href="https://wolkowyski.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/link-portfolio.svg"><img src="assets/a/light/link-portfolio.svg" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/wolkowyski/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/link-linkedin.svg"><img src="assets/a/light/link-linkedin.svg" alt="LinkedIn"></picture></a><a href="mailto:braianwolkowyski2005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/link-email.svg"><img src="assets/a/light/link-email.svg" alt="Email"></picture></a>
+<a href="https://wolkowyski.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/link-portfolio.svg"><img src="assets/a/light/link-portfolio.svg" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/wolkowyski/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/link-linkedin.svg"><img src="assets/a/light/link-linkedin.svg" alt="LinkedIn"></picture></a><a href="mailto:braianwolkowyski2005@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/link-email.svg"><img src="assets/a/light/link-email.svg" alt="Email"></picture></a><a href="https://wolkowyski.github.io/cv/braian-wolkowyski-cv-en.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/a/dark/link-cv.svg"><img src="assets/a/light/link-cv.svg" alt="CV (PDF)"></picture></a>
 </p>
 
 <p align="left">
